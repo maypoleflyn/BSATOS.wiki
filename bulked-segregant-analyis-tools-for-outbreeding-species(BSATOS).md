@@ -1,0 +1,2 @@
+Welcome to the BSATOS wiki!
+bulked-segregant analyis tools for outbreeding species(BSATOS) is developed by Dr.Shen Fei,from institute for horticultue plants,China Argicultural University.BSATOS is designed for NGS-based Bulked-segregant analysis for outbreeding species,includings fruits trees,such as apple,cirtus. 
