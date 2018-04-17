@@ -14,7 +14,7 @@ Commands:
   -- multi select genes based on multi-omics data 
 
 
-
+ bsatos prep [options]
 
 
 
