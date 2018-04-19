@@ -11,7 +11,8 @@ Commands:
   -- si      calculate |SNP index| based on the AFD
   -- smooth  smooth the afd/ed/si/g value 
   -- narrow_peak narrow down the peaks based on the multiple G value peaks and assign RDS to regions
-  -- multi select genes based on multi-omics data 
+  -- multi   select genes based on multi-omics data 
+  -- qh      estimate QTL heritability based on AFD
 
 
  bsatos prep [options]
