@@ -29,6 +29,19 @@ BWA
 BWA should be installed in the system and a link of executable should be included in the 'software folder' 
 http://bio-bwa.sourceforge.net/
 
+HapCUT2
+
+HapCUT2 and extractHAIRS should be installed in the system and a link of executable should be inclued in the 'software folder' 
+https://github.com/vibansal/HapCUT2
+
+
+Besides all of those
+
+Delly2 (https://github.com/dellytools/delly) and filter (in-house bins are all included in the 'software folder' 
+
+
+
+
 
 
  
