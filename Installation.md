@@ -4,32 +4,32 @@ BSATOS is a Perl script with a collection of Perl modules. Just having a copy of
 
 
 
-Prerequisites:
+**Prerequisites:**
 
-PERL
+**PERL**
 
 Please visit the Perl website should you need Perl for your computer. BSATOS has been run with Perl v5.10.1 to v5.18.2 successfully.
 
-R
+**R**
 Please visit the CRAN website should you need R for your computer
 https://www.r-project.org/
 
-SAMtools 
+**SAMtools **
 
 SAMTOOLs (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
 http://www.htslib.org/download/
 
-BCFtools
+**BCFtools**
 
 BCFtools (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
 http://www.htslib.org/download/
 
-BWA
+**BWA**
 
 BWA should be installed in the system and a link of executable should be included in the 'software folder' 
 http://bio-bwa.sourceforge.net/
 
-HapCUT2
+**HapCUT2**
 
 HapCUT2 and extractHAIRS should be installed in the system and a link of executable should be inclued in the 'software folder' 
 https://github.com/vibansal/HapCUT2
@@ -37,7 +37,7 @@ https://github.com/vibansal/HapCUT2
 
 Besides all of those
 
-Delly2 (https://github.com/dellytools/delly) and filter (in-house bins are all included in the 'software folder' 
+**Delly2 (**https://github.com/dellytools/delly) and **filter **(in-house bins are all included in the 'software folder' 
 
 
 
