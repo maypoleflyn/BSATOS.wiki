@@ -14,6 +14,7 @@ Please visit the Perl website should you need Perl for your computer. BSATOS has
 Please visit the CRAN website should you need R for your computer
 https://www.r-project.org/
 
+
 **SAMtools **
 
 SAMTOOLs (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
