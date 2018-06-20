@@ -38,7 +38,7 @@ https://github.com/vibansal/HapCUT2
 
 Besides all of those
 
-**Delly2 (**https://github.com/dellytools/delly),  **filter **(in-house bins) and ANNOVAR( http://annovar.openbioinformatics.org/en/latest/) are all  included in the 'software folder' 
+**Delly2 (**https://github.com/dellytools/delly),  **filter **(in-house bins) and **ANNOVAR** ( http://annovar.openbioinformatics.org/en/latest/) are all  included in the 'software folder' 
 
 
 
