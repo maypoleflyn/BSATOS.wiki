@@ -17,7 +17,7 @@ https://www.r-project.org/
 
 **SAMtools **
 
-SAMTOOLs (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
+**SAMTOOLs **(>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
 http://www.htslib.org/download/
 
 **BCFtools**
