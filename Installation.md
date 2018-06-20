@@ -1,0 +1,34 @@
+We have run BSATOS on Linux (CentOS, Ubuntu) and Mac (El Capitan v10.11.6) system .
+
+BSATOS is a Perl script with a collection of Perl modules. Just having a copy of them downloaded from GitHub to a machine with Perl interpreter pre-installed would be sufficient. (~few minutes)
+
+
+
+Prerequisites:
+
+PERL
+
+Please visit the Perl website should you need Perl for your computer. BSATOS has been run with Perl v5.10.1 to v5.18.2 successfully.
+
+R
+Please visit the CRAN website should you need R for your computer
+https://www.r-project.org/
+
+SAMtools 
+
+SAMTOOLs (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
+http://www.htslib.org/download/
+
+BCFtools
+
+BCFtools (>=1.2) should be installed in the system and a link of executable should be included in 'software folder' 
+http://www.htslib.org/download/
+
+BWA
+
+BWA should be installed in the system and a link of executable should be included in the 'software folder' 
+http://bio-bwa.sourceforge.net/
+
+
+
+ 
