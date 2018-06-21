@@ -36,6 +36,13 @@ HapCUT2 and extractHAIRS should be installed in the system and a link of executa
 https://github.com/vibansal/HapCUT2
 
 
+**gffread**
+
+https://github.com/gpertea/gffread
+
+
+
+
 Besides all of those
 
 ****Delly2** (**https://github.com/dellytools/delly),  **filter **(in-house bins) and **ANNOVAR** ( http://annovar.openbioinformatics.org/en/latest/) are all  included in the 'software folder' 
