@@ -61,7 +61,6 @@ BAM files
    https://drive.google.com/open?id=1vO6to2wONCffxyFJPcky1aMIfQGSS1DJ
  
 
-
  3) download genome fasta file
  
      https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
