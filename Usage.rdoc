@@ -89,7 +89,7 @@ bsatos.pl prep --Hp1 <H fastq1> --Hp2 <H fastq2> --Lp1 <L fastq1>  --Lp2 <L fast
 --------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------
 
-=== ./bsatos phase  
+=== ./bsatos.pl phase  
 
 == construct haplotype block 
 
@@ -105,13 +105,38 @@ bsatos.pl phase --Pbam <P bam file> --Mbam <M bam file> --Hbam <H bam file> --Lb
           --phase2 <T/F> phasing two heterzyous site using two local-phasing strategy; default: F; please note if T, this step is very slow
           --oprefix  <outputPrefix>
           --var <variation>
-
-
 ----------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------
 
+=== ./bsatos.pl afd 
 
+== calculate and filter allele frequency difference between two extreme pools [ED/g value/SNP index] and smooth the afd/ed/si/g value
 
+Please specify the output prefix
+
+bsatos.pl afd -d <ed/g/si> --oprefix <file> -g1 <G1 file from prep> -g2 <G2 file from prep> -g3 <G3 file> from prep> -phase <phase block file from phase module>   
+
+------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
+
+./bsatos.pl polish 
+
+=== polish candidate QTLs region and remove nosiy makers based on haplotype information
+
+Please specify the output prefix
+
+bsatos.pl polish -d <g/si/ed>  --oprefix <file> -g1 <G1 file from afd> -g2 <G2 file from afd> -g3 <G3 file> from afd> -phase <phase block file from phase module>   
+
+------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------
+
+=== ./bsatos.pl qtl_pick
+
+== judge and pick up QTLs from three types of peaks
+
+Please specify the output prefix
+
+bsatos.pl qtl_pick  --oprefix <file> --g1 <G1 file from polish> --g2 <G2 file from polish> --g3 <G3 file from polish> --v <annotated SNVs file from prepar step> --sv <annotated SVs file from prepar step> --gtf <gene.gtf file>  --hap <haplotye file> 
 
 
 
