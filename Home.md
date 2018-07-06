@@ -26,22 +26,59 @@ https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
 Let's assume that BASTOS is installed 
 
-### Demo data
+\#Demo data
 
 You could try out the public dataset Apple acid as BSATOS.
 
  1) download reads (fastq) OR download reads alignment (BAM file) from two extreme pools 
 
+Fatsq files from two extremes
  
+     H_1.fastq.gz H_2.fastq.gz    
+     L_1.fastq.gz L_2.fastq.gz                    
+
  2) download reads (fastq) OR download reads alignment (BAM file) from two parents.
 
- 3) download genome fasta file
+Fatsq files from two parents
 
+      P_1.fastq.gz P_2.fastq.gz
+      M_1.fastq.gz M_2.fastq.gz
+
+ 3) download genome fasta file
+ 
+Genome file:
+  
+     genome.fasta
+     
  4) download gene.gtf file 
 
+Gene file:
+
+     gene.gtf
+
+## BSATOS processes
+
+\# generate the bash script for processing:
+
+run:
+
+## ./bsatos.pl script --oprefix script --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
+
+\# change script to be executable:
+
+run:
+
+## chmod u+x script.sh
+
+\# start the script
+
+run:
+
+## ./script.sh
 
 
-  
+
+
 
  
 
