@@ -66,7 +66,7 @@ http://annovar.openbioinformatics.org/en/latest/)
 
 Besides all of those
 
-****Delly2** (**https://github.com/dellytools/delly),  **filter **(in-house bins) and 
+****Delly2** (**https://github.com/dellytools/delly),  **filter **(in-house bins) are included in the 'softeware folder'
 
 
 
