@@ -1,21 +1,127 @@
-Program: bsatos (bulked segregant analysis tools for outbreeding species)
-Version: 1.0.1
+=== Program: bsatos (bulked segregant analysis tools for outbreeding species)
+=== Version: 1.0.1
 
-Usage:  bsatos <command> [options]
+-----------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------
+ 
+Running bsatos.pl without any parameter
 
-Commands:
-  -- prep    prepare the input data
-  -- phase   construct haplotype block 
-  -- afd     calculate and filter allele frequency difference between two extreme pools
-  -- ed      calculate ED based on the AFD  
-  -- si      calculate |SNP index| based on the AFD
-  -- smooth  smooth the afd/ed/si/g value 
-  -- narrow_peak narrow down the peaks based on the multiple G value peaks and assign RDS to regions
-  -- multi   select genes based on multi-omics data 
-  -- qh      estimate QTL heritability based on AFD
+===   ./bsatos.pl
+
+will provide the list of commands bsatos support.
+
+Please specify the command.
+
+bsatos.pl <command> -h
+ 
+ -- prepar  prepare the parents data   
+ -- prep    prepare the input data
+ -- phase   construct haplotype block 
+ -- afd     calculate and filter allele frequency difference between two extreme pools [ED/g value/SNP index] and smooth the afd/ed/si/g value
+ -- polish  polish candidate QTLs region and remove nosiy makers based on haplotype information
+ -- qtl_pick judge and pick up QTLs from three types of peaks  
+ -- script   write a bash-script for all the data processing
+
+bsatos (bulked segregant analysis tools for outbreeding species) Version: 1.0.1; Author: Fei Shen (flynn123@cau.edu.cn);
+
+---------------------------------------------------------------------------------  
+---------------------------------------------------------------------------------
+
+=== ./bsatos.pl  prepar
+ 
+== prepare the parent data including SNVs and SVs calling, annotation, filtering and separating based on different segragation patterns. 
 
 
- bsatos prep [options]
+Please specify the output prefix
+
+bsatos.pl prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix> | --Pbam <> --Mbam <> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
+
+          --Pp1 <pollen fastq1>
+          --Pp2 <pollen fastq2>
+          --Mp1 <mathern fastq1>
+          --Mp2 <mathern fastq2>
+          --Pbam <P bam file>
+          --Mbam <M bam file>
+          --genome <reference genome>
+          --oprefix  <outputPrefix>
+          --gtf <genome gtf file>
+
+
+Users could use clean reads (fastq files) as input 
+
+./bsatos.pl prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix>  
+
+OR
+
+Users could use read alignment (sorted BAM files) as input 
+
+BAM files could be prepared using Burrow-Wheeler Aligner (BWA),Bowtie2, Subread  and so on. 
+
+BWA  
+http://bio-bwa.sourceforge.net/
+https://github.com/lh3/bwa
+
+Bowtie2
+http://bowtie-bio.sourceforge.net/bowtie2/
+
+./bastos.pl prepar --Pbam <P bam file> --Mbam <M bam file> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
+
+------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------
+=== ./bsatos.pl prep
+
+== extracting reads counts data of two extreme pools based on the three segregation pattern respectively.   
+
+Please specify the output prefix
+
+bsatos.pl prep --Hp1 <H fastq1> --Hp2 <H fastq2> --Lp1 <L fastq1>  --Lp2 <L fastq2> --genome <reference> --g1 <G1> --g2 <G2> --g3 <G3>  --prefix <outputPrefix>
+
+          --Hp1 <High pool fastq1> |    |
+          --Hp2 <High pool fastq2> | OR | --Hbam <bam file from High pool>  
+          --Lp1 <Low pool fastq1>  |    | --Lbam <bam file from Low  pool>
+          --Lp2 <Low pool fastq2>  |    |
+          --genome <reference genome>
+          --g1 <G1 file>           | 
+          --g2 <G2 file>           |  OR NOT merge three types of markers     
+          --g3 <G3 file>           |    
+          --oprefix  <outputPrefix>
+
+--------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------
+
+=== ./bsatos phase  
+
+== construct haplotype block 
+
+Please specify the output prefix
+
+bsatos.pl phase --Pbam <P bam file> --Mbam <M bam file> --Hbam <H bam file> --Lbam <L bam file>  --genome <reference>  --oprefix <outputPrefix> --phase2 <T/F>
+
+          --Pbam <P bam file>
+          --Mbam <M bam file>
+          --Hbam <H bam file>
+          --Lbam <L bam file>
+          --genome <reference genome>
+          --phase2 <T/F> phasing two heterzyous site using two local-phasing strategy; default: F; please note if T, this step is very slow
+          --oprefix  <outputPrefix>
+          --var <variation>
+
+
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
