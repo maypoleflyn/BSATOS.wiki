@@ -139,7 +139,32 @@ Please specify the output prefix
 bsatos.pl qtl_pick  --oprefix <file> --g1 <G1 file from polish> --g2 <G2 file from polish> --g3 <G3 file from polish> --v <annotated SNVs file from prepar step> --sv <annotated SVs file from prepar step> --gtf <gene.gtf file>  --hap <haplotye file> 
 
 
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
 
+=== ./bsatos.pl script
+=== write a bash-script for all the data processing
+
+
+bsatos.pl script  --oprefix <result folder> --genome <genome fasta> --gtf <gene gtf> --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --hf1 <H pools fastq1> --hf2 <H pool fastq2> --lf1 <L pool fastq1> --lf2 <L pool fastq2> |--oprefix <result folder> --genome <genome fasta> --gtf <gene gtf> --pb <P bam> --mb <M Bam> --hb <H Bam> --lb <L Bam> 
+
+         --oprefix: the prefix of the result folder
+         --genome:  the genome fasta file
+         --gtf:     the gtf file of the genes
+         --pf1:     the paired-end1 fastq file of the pollen parent    | |    | --pb  :  BAM file of the pollen parent
+         --pf2:     the paired-end2 fastq file of the pollen parent    | |    |
+         --mf1:     the paired-end1 fastq file of the maternal parent  | |    | --mb  :  BAM file of the maternal parent 
+         --mf2:     the paired-end2 fastq file of the maternal parent  | | OR |     
+         --hf1:     the paired-end1 fastq file of the H pool reads     | |    | --hb  :  BAM file of the H pool 
+         --hf2:     the paired-end2 fastq file of the H pool reads     | |    |
+         --lf1:     the paired-end1 fastq file of the L pool reads     | |    | --lb  :  BAM file of the L pool
+         --lf2:     the paired-end2 fastq file of the L pool reads     | |    |
+     
+BSATOS (bulked segregant analysis tools for outbreeding species) Version: 1.0.1; Author: Fei Shen (flynn123@cau.edu.cn); 
+
+
+----------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------
 
 
 
