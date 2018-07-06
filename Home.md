@@ -83,7 +83,7 @@ run:
 
 Write a bash script for BASTOS pipeline stringing together 'prepar', 'prep', 'phase', 'afd', 'polish' and 'qtl_pick'.
 
-
+https://github.com/maypoleflyn/BSATOS/wiki/Commands
 
 
 
