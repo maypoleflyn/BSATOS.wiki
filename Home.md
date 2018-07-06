@@ -47,13 +47,13 @@ Fatsq files from two parents
  3) download genome fasta file
  
 Genome file:
-  
+     https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj 
      genome.fasta
      
  4) download gene.gtf file 
 
 Gene file:
-
+     https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ
      gene.gtf
 
 ## BSATOS processes
