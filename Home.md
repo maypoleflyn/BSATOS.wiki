@@ -26,9 +26,28 @@ https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
 Let's assume that BASTOS is installed 
 
+### Demo data
+
+You could try out the public dataset Apple acid as BSATOS.
+
+ 1) download reads (fastq) OR download reads alignment (BAM file) from two extreme pools 
+
+ 
+ 2) download reads (fastq) OR download reads alignment (BAM file) from two parents.
+
+ 3) download genome fasta file
+
+ 4) download gene.gtf file 
 
 
 
+  
+
+ 
+
+
+
+   
 
 
 
