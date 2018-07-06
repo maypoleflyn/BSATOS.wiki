@@ -3,6 +3,23 @@ We have run BSATOS on Linux (CentOS, Ubuntu) and Mac (El Capitan v10.11.6) syste
 BSATOS is a Perl script with a collection of Perl modules. Just having a copy of them downloaded from GitHub to a machine with Perl interpreter pre-installed would be sufficient. (~few minutes)
 
 
+### Download
+
+https://github.com/maypoleflyn/BSATOS/releases
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 **Prerequisites:**
 
