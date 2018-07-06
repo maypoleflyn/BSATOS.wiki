@@ -35,7 +35,16 @@ You could try out the public dataset Apple acid as BSATOS.
 Fatsq files from two extremes
  
      H_1.fastq.gz H_2.fastq.gz    
-     L_1.fastq.gz L_2.fastq.gz                    
+     L_1.fastq.gz L_2.fastq.gz      
+
+OR 
+
+BAM files 
+ 
+    https://drive.google.com/open?id=1WpVfhYrpxnfr6Fxt-wBhDatUJwvg6jYi 
+
+    https://drive.google.com/open?id=1rvdlxQ9teyyrdg9Wx8WiCMYLTPXe5-Zc 
+
 
  2) download reads (fastq) OR download reads alignment (BAM file) from two parents.
 
@@ -43,18 +52,24 @@ Fatsq files from two parents
 
       P_1.fastq.gz P_2.fastq.gz
       M_1.fastq.gz M_2.fastq.gz
+OR  
+
+BAM files
+
+   https://drive.google.com/open?id=1d3g5bH0zrnLJimVzItmuL4tU5ZzrYbFV
+
+   https://drive.google.com/open?id=1vO6to2wONCffxyFJPcky1aMIfQGSS1DJ
+ 
+
 
  3) download genome fasta file
  
-Genome file:
-     https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj 
-     genome.fasta
+     https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
+    
      
  4) download gene.gtf file 
 
-Gene file:
-     https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ
-     gene.gtf
+    https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ
 
 ## BSATOS processes
 
