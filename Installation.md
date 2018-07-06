@@ -57,12 +57,16 @@ https://github.com/vibansal/HapCUT2
 
 https://github.com/gpertea/gffread
 
+**ANNOVAR** 
 
+ANNOVAR should be installed in the system and all the bins should included in the system pathway. 
+
+http://annovar.openbioinformatics.org/en/latest/) 
 
 
 Besides all of those
 
-****Delly2** (**https://github.com/dellytools/delly),  **filter **(in-house bins) and **ANNOVAR** ( http://annovar.openbioinformatics.org/en/latest/) are all  included in the 'software folder' 
+****Delly2** (**https://github.com/dellytools/delly),  **filter **(in-house bins) and 
 
 
 
