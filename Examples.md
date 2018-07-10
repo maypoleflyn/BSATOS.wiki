@@ -31,9 +31,13 @@ The application of BASTOS to map key genes associated with apple acidity.
                                 
     1. generate bash script.
 
-    ./bsatols script --oprefix result_folder --genome <genome fasta> --gtf <gene gtf> --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --hf1 <H pools fastq1> --hf2 <H pool fastq2> --lf1 <L pool fastq1> --lf2 <L pool fastq2> |--oprefix <result folder> --genome <genome fasta> --gtf <gene gtf> --pb <P bam> --mb <M Bam> --hb <H Bam> --lb <L Bam>
+    ./bsatols script --oprefix result_folder --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz >script.sh
 
-
+    2. run bash script 
+    
+     sh ./script.sh
+    
+    
  
 
 
