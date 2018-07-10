@@ -1,1 +1,41 @@
-Examples
+### Examples 1:
+
+The application of BASTOS to map key genes associated with apple acidity.
+
+1) BSATOS installation 
+
+ https://github.com/maypoleflyn/BSATOS/wiki/Installation
+
+2) data download
+ 
+ 1. Paired reads from high fruit apple acidity pool
+ 
+ 2. Paired reads from low fruit apple acidity pool
+
+ 3. Paried reads from pollen parent 
+
+ 4. Paried reads from maternal parent
+
+ 5. Download reference genome file and gtf file
+
+ gene.gtf:
+
+ https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ 
+
+ genome.fasta:
+
+ https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
+
+
+3) run BASTOS script to get results using only one-step 
+                                
+    1. generate bash script.
+
+    ./bsatols script --oprefix result_folder --genome <genome fasta> --gtf <gene gtf> --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --hf1 <H pools fastq1> --hf2 <H pool fastq2> --lf1 <L pool fastq1> --lf2 <L pool fastq2> |--oprefix <result folder> --genome <genome fasta> --gtf <gene gtf> --pb <P bam> --mb <M Bam> --hb <H Bam> --lb <L Bam>
+
+
+ 
+
+
+    
+ 
