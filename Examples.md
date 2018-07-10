@@ -2,11 +2,11 @@
 
 The application of BASTOS to map key genes associated with apple acidity.
 
-1) BSATOS installation 
+# 1) BSATOS installation 
 
  https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
-2) data download
+# 2) data download
  
  1. Paired reads from high fruit apple acidity pool
  
@@ -27,7 +27,7 @@ The application of BASTOS to map key genes associated with apple acidity.
  https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
 
 
-3) run BASTOS script to get results using only one-step 
+# 3) run BASTOS script to get results using only one-step 
                                 
     1. generate bash script.
 
