@@ -133,8 +133,8 @@ The data come from reads files of examples 2 above.
 # 3) run BASTOS script to get results using only one-step 
                                 
     1. generate bash script
-   
-   ./bsatos script --oprefix result_folder --genome genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam > script.sh
+
+    ./bsatos script --oprefix result_folder --genome genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam > script.sh
 
     2. run bash script 
     
