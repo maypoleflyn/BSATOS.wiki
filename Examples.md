@@ -41,9 +41,9 @@ The application of BASTOS to map key genes associated with apple acidity.
 ---------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------   
  
-Example 2:
+# Example 2:
 
-The application of BASTOS to map key genes associated with apple fruit ring rot.
+ The application of BASTOS to map key genes associated with apple fruit ring rot.
 
 
 # 1) BSATOS installation 
