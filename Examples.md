@@ -82,6 +82,74 @@ The application of BASTOS to map key genes associated with apple acidity.
      sh ./script.sh
     
 
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+
+Example 3:
+
+Quick test using the aligned reads (BAMs) files of Chromosome 6  
+The data come from reads files of examples 2 above.
+
+
+
+# 1) BSATOS installation 
+
+ https://github.com/maypoleflyn/BSATOS/wiki/Installation
+
+# 2) data download
+ 
+ 1. BAM file from resistant pool (H pool)
+    
+   H.bam:
+   https://drive.google.com/open?id=1rvdlxQ9teyyrdg9Wx8WiCMYLTPXe5-Zc
+  
+ 2. BAM file from susceptible pool (L pool)
+
+   L.bam:
+   https://drive.google.com/open?id=1WpVfhYrpxnfr6Fxt-wBhDatUJwvg6jYi
+
+ 3. BAM file from pollen parent
+    
+   P.bam:
+   https://drive.google.com/open?id=1vO6to2wONCffxyFJPcky1aMIfQGSS1DJ
+ 
+ 4. BAM file from maternal parent
+    
+   M.bam:
+   https://drive.google.com/open?id=1d3g5bH0zrnLJimVzItmuL4tU5ZzrYbFV
+
+ 5. Download reference genome file and gtf file
+
+ gene.gtf:
+
+ https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ 
+
+ genome.fasta:
+
+ https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
+
+
+# 3) run BASTOS script to get results using only one-step 
+                                
+    1. generate bash script.
+   ./bsatos script --oprefix result_folder --genome genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam   >script.sh
+
+    2. run bash script 
+    
+     sh ./script.sh
+    
+
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
 
 
 
