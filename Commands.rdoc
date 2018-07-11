@@ -10,12 +10,12 @@ Running bsatos.pl without any parameter
 
 will provide the list of commands bsatos support.
 
-“Program: bsatos (Bulked segregant analysis tools for outbreeding species)
-Version: 1.0
+Program\: bsatos (Bulked segregant analysis tools for outbreeding species)
+Version\: 1.0
 
-Usage:   bsatos <command> [options]
+Usage\:   bsatos <command> [options]
 
-Command: prepar      prepare the parents data
+Command\: prepar      prepare the parents data
          prep        prepare the pool data
          haplotype   construct haplotype block
          afd         calculate and filter allele frequency difference between two extreme pools
