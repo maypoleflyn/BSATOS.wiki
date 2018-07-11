@@ -6,45 +6,48 @@
  
 Running bsatos.pl without any parameter
 
-===   ./bsatos.pl
+===   ./bsatos
 
 will provide the list of commands bsatos support.
 
-Please specify the command.
 
-bsatos.pl <command> -h
- 
- -- prepar  prepare the parents data   
- -- prep    prepare the input data
- -- phase   construct haplotype block 
- -- afd     calculate and filter allele frequency difference between two extreme pools [ED/g value/SNP index] and smooth the afd/ed/si/g value
- -- polish  polish candidate QTLs region and remove nosiy makers based on haplotype information
- -- qtl_pick judge and pick up QTLs from three types of peaks  
- -- script   write a bash-script for all the data processing
+Program: bsatos (Bulked segregant analysis tools for outbreeding species)
+Version: 1.0
 
-bsatos (bulked segregant analysis tools for outbreeding species) Version: 1.0.1; Author: Fei Shen (flynn123@cau.edu.cn);
+Usage:   bsatos <command> [options]
+
+Command: prepar      prepare the parents data
+         prep        prepare the pool data
+         haplotype   construct haplotype block
+         afd         calculate and filter allele frequency difference between two extreme pools
+         polish      polish candidate QTLs region and remove nosiy makers based on haplotype information
+         qtl_pick    judge and pick up QTLs from three types of peaks
+         script      write a bash-script for all the data processing
 
 ---------------------------------------------------------------------------------  
 ---------------------------------------------------------------------------------
 
-=== ./bsatos.pl  prepar
+=== ./bsatos  prepar
  
 == prepare the parent data including SNVs and SVs calling, annotation, filtering and separating based on different segragation patterns. 
 
+Usage:  bastos prepar [options] 
 
-Please specify the output prefix
+Options:  --Pp1          paired-end1 fastq file from pollen parent  [FASTQ format]
+          --Pp2          paired-end2 fastq file from pollen parent  [FASTQ format]
+          --Mp1          paired-end1 fastq file from maternal parent [FASTQ format]
+          --Mp2          paired-end2 fastq file from maternal parent [FASTQ format]
+          --Pbam         pre-aligned bam file from pollen parent  [Not required, if --Pp1 & --Pp2]
+          --Mbam         pre-aligned bam file from maternal parent [Not required, if --Mp1 & --Mp2]  
+          --genome       reference genome [FASTA format]
+          --oprefix      output dir name prefix   
+          --gtf          gene gtf file [GTF format]Example:
 
-bsatos.pl prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix> | --Pbam <> --Mbam <> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
-
-          --Pp1 <pollen fastq1>
-          --Pp2 <pollen fastq2>
-          --Mp1 <mathern fastq1>
-          --Mp2 <mathern fastq2>
-          --Pbam <P bam file>
-          --Mbam <M bam file>
-          --genome <reference genome>
-          --oprefix  <outputPrefix>
-          --gtf <genome gtf file>
+Example:
+ 
+ 1) bsatos prepar --Pp1 P_1.fastq --Pp2 P_2.fastq --Mp1 M_1.fastq --Mp2 M_fastq --genome genome.fasta --gtf gene.gtf --prefix prepar
+ OR
+ 2) bastos prepar --Pbam P.bam --Mbam M.bam --genome genome.fasta --gtf gene.gtf --prefix prepar 
 
 
 Users could use clean reads (fastq files) as input 
@@ -68,53 +71,80 @@ http://bowtie-bio.sourceforge.net/bowtie2/
 
 ------------------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------
-=== ./bsatos.pl prep
+=== ./bsatos prep
 
 == extracting reads counts data of two extreme pools based on the three segregation pattern respectively.   
 
-Please specify the output prefix
+Usage: bastos prep [options]
+         
+        
+Options:  --Hp1       paired-end1 fastq file from high extreme pool  [FASTQ format]
+          --Hp2       paired-end1 fastq file from high extreme pool  [FASTQ format]
+          --Lp1       paired-end1 fastq file from low extreme pool   [FASTQ format]
+          --Lp2       paired-end1 fastq file from low extreme pool   [FASTQ format]
+          --Hbam      pre-aligned bam file from high extreme pool    [Not required, if --Hp1 & --Hp2] 
+          --Lbam      pre-aligned bam file from low extreme pool     [Not required, if --Lp1 & --Lp2]
+          --genome    reference genome [FASTA format]
+          --g1        G1 file from prepar step  
+          --g2        G2 file from prepar step          
+          --g3        G3 file from prepar step           
+          --oprefix   output dir name prefix
 
-bsatos.pl prep --Hp1 <H fastq1> --Hp2 <H fastq2> --Lp1 <L fastq1>  --Lp2 <L fastq2> --genome <reference> --g1 <G1> --g2 <G2> --g3 <G3>  --prefix <outputPrefix>
 
-          --Hp1 <High pool fastq1> |    |
-          --Hp2 <High pool fastq2> | OR | --Hbam <bam file from High pool>  
-          --Lp1 <Low pool fastq1>  |    | --Lbam <bam file from Low  pool>
-          --Lp2 <Low pool fastq2>  |    |
-          --genome <reference genome>
-          --g1 <G1 file>           | 
-          --g2 <G2 file>           |  OR NOT merge three types of markers     
-          --g3 <G3 file>           |    
-          --oprefix  <outputPrefix>
+Example:
+
+1)
+    bsatos prep --Hp1 H_1.fastq --Hp2 H_2.fastq --Lp1 L_1.fastq --Lp2 L_2.fastq --genome genome.fasta  --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --prefix prep
+
+OR
+
+2) 
+    bastos prep --Hbam H.bam --Lbam L.bam --genome genome.fasta --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --prefix prep 
+
 
 --------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------
 
-=== ./bsatos.pl phase  
+=== ./bsatos haplotype  
 
 == construct haplotype block 
 
-Please specify the output prefix
 
-bsatos.pl phase --Pbam <P bam file> --Mbam <M bam file> --Hbam <H bam file> --Lbam <L bam file>  --genome <reference>  --oprefix <outputPrefix> --phase2 <T/F>
+Usage: bastos haplotype 
 
-          --Pbam <P bam file>
-          --Mbam <M bam file>
-          --Hbam <H bam file>
-          --Lbam <L bam file>
-          --genome <reference genome>
-          --phase2 <T/F> phasing two heterzyous site using two local-phasing strategy; default: F; please note if T, this step is very slow
-          --oprefix  <outputPrefix>
-          --var <variation>
+   Option: --Pbam     pre-aligned bam file from pollen parent 
+           --Mbam     pre-aligned bam file from maternal parent
+           --Hbam     pre-aligned bam file from high extreme pool
+           --Lbam     pre-aligned bam file from high extreme pool
+           --genome   reference genome [FASTA format]
+           --phase2   use samtools algorithm or HAPCUT2 algorithm to assembly haplotype [default:T; T: samtools; F:HAPCUT2]   
+           --oprefix  output dir name prefix 
+
+Example:
+
+    bsatos haplotype --Pbam P.bam --Mbam M.bam --Hbam H.bam --Lbam L.bam --genome genome.fasta --oprefix haplotype  
+
+
 ----------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------
 
-=== ./bsatos.pl afd 
+=== ./bsatos afd 
 
 == calculate and filter allele frequency difference between two extreme pools [ED/g value/SNP index] and smooth the afd/ed/si/g value
 
-Please specify the output prefix
+Usage:  bastos afd [options]
 
-bsatos.pl afd -d <ed/g/si> --oprefix <file> -g1 <G1 file from prep> -g2 <G2 file from prep> -g3 <G3 file> from prep> -phase <phase block file from phase module>   
+  Options: --d      The statistic in the pipeline: ED/G value/SNP index; [ed/g/si]; default:g
+           --g1     G1 file from prep 
+           --g2     G2 file from prep 
+           --g3     G3 file> from prep 
+           --phase  phase block file from phase module
+           --prefix output dir name prefix 
+
+Example:
+
+   bsatos afd --d g --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --phase merged.block --prefix afd 
+
 
 ------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------
