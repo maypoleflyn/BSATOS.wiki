@@ -10,7 +10,6 @@ Running bsatos.pl without any parameter
 
 will provide the list of commands bsatos support.
 
-
 Program: bsatos (Bulked segregant analysis tools for outbreeding species)
 Version: 1.0
 
