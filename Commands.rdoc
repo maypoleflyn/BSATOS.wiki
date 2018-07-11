@@ -53,7 +53,7 @@ Example:
 
 Users could use clean reads (fastq files) as input 
 
-./bsatos.pl prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix>  
+./bsatos  prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix>  
 
 OR
 
@@ -68,7 +68,7 @@ https://github.com/lh3/bwa
 Bowtie2
 http://bowtie-bio.sourceforge.net/bowtie2/
 
-./bastos.pl prepar --Pbam <P bam file> --Mbam <M bam file> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
+./bastos prepar --Pbam <P bam file> --Mbam <M bam file> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
 
 ------------------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------
