@@ -10,7 +10,7 @@ Running bsatos.pl without any parameter
 
 will provide the list of commands bsatos support.
 
-Program: bsatos (Bulked segregant analysis tools for outbreeding species)
+“Program: bsatos (Bulked segregant analysis tools for outbreeding species)
 Version: 1.0
 
 Usage:   bsatos <command> [options]
@@ -21,7 +21,7 @@ Command: prepar      prepare the parents data
          afd         calculate and filter allele frequency difference between two extreme pools
          polish      polish candidate QTLs region and remove nosiy makers based on haplotype information
          qtl_pick    judge and pick up QTLs from three types of peaks
-         script      write a bash-script for all the data processing
+         script      write a bash-script for all the data processing”
 
 ---------------------------------------------------------------------------------  
 ---------------------------------------------------------------------------------
