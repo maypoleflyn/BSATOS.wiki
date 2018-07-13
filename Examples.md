@@ -44,14 +44,17 @@ The application of BASTOS to map key genes associated with apple acidity.
 # Example 2:
 
  The application of BASTOS to map key genes associated with apple fruit ring rot.
-
+  
 
 # 1) BSATOS installation 
 
  https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
 # 2) data download
- 
+  
+   Download data from NCBI SRA database 
+   https://www.ncbi.nlm.nih.gov/sra/SRP153065
+
  1. Paired reads from resistant pool
  
  2. Paired reads from susceptible pool
