@@ -56,13 +56,17 @@ The application of BASTOS to map key genes associated with apple acidity.
    https://www.ncbi.nlm.nih.gov/sra/SRP153065
 
  1. Paired reads from resistant pool
-    **SRR7510379**
+
+    SRR7510379
  2. Paired reads from susceptible pool
-   ** SRR7510380**
- 3. Paried reads from pollen parent 
-**    SRR7510381**
+
+    SRR7510380
+ 3. Paried reads from pollen parent
+ 
+    SRR7510381
  4. Paried reads from maternal parent
-   ** SRR7510382**
+
+    SRR7510382
  5. Download reference genome file and gtf file
 
  gene.gtf:
