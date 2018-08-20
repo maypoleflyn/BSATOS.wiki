@@ -8,8 +8,7 @@ BSATOS is a Perl script with a collection of Perl modules. Just having a copy of
 https://github.com/maypoleflyn/BSATOS/releases
 
 
-
-
+We distribute it as a convenient Dockerfile that automates the whole installation process 
 
 
 
