@@ -33,27 +33,71 @@ Command:
 
 Usage:  bastos prepar [options] 
 
-Options:  
-          --Pp1          paired-end1 fastq file from pollen parent  [FASTQ format]
-          --Pp2          paired-end2 fastq file from pollen parent  [FASTQ format]
-          --Mp1          paired-end1 fastq file from maternal parent [FASTQ format]
-          --Mp2          paired-end2 fastq file from maternal parent [FASTQ format]
-          --Pbam         pre-aligned bam file from pollen parent  [Not required, if --Pp1 & --Pp2]
-          --Mbam         pre-aligned bam file from maternal parent [Not required, if --Mp1 & --Mp2]  
-          --genome       reference genome [FASTA format]
-          --oprefix      output dir name prefix   
-          --gtf          gene gtf file [GTF format]Example:
+Options:  --pf1       FILE        paired-end1 fastq file from pollen parent  [FASTQ format]
+          --pf2       FILE        paired-end2 fastq file from pollen parent  [FASTQ format]
+          --mf1       FILE        paired-end1 fastq file from maternal parent [FASTQ format]
+          --mf2       FILE        paired-end2 fastq file from maternal parent [FASTQ format]
+          --pb        FILE        pre-aligned bam file from pollen parent  [Not required, if --Pp1 & --Pp2]
+          --mb        FILE        pre-aligned bam file from maternal parent [Not required, if --Mp1 & --Mp2]  
+          --r         FILE        reference genome [FASTA format]
+          --o         FILE        output dir name prefix  [prepar] 
+          --gtf/gff   FILE        gene GTF/GFF file [GTF2/GFF3 format]
+          
 
+
+
+Aligment Options:
+
+           --t  INT        number of threads [1]
+
+SNV Calling Options:
+
+           --aq  INT       skip alignments with mapQ smaller than INT [30]
+
+SV Calling Options:
+          
+           --vq INT        skip alignments with mapQ smaller than INT [30]
+
+SNV filtering Options:
+
+           --d  INT        skip SNVs with reads depth smaller than INT [10]   
+           --sq INT        skip SNVs with phred-scaled quality smaller than [30]
+                       
+
+Outputs:
+
+   prefix_dir  [DIR]
+
+   P_M_G1 [FILE]  the genotype of the markers are homozygous in maternal parent but are heterozygous in pollen parent       
+   P_M_G2 [FILE]  the genotype of the markers are homozygous in pollen parent but is heterozygous in maternal parent
+   P_M_G3 [FILE]  the genotype of the markers are both heterozygous 
+   M_P.snv [FILE] the SNVs vcf file of two parents  
+   sv.vcf [FILE]  the SVs vcf file of two  parents
+
+   prefix_dir/anno [DIR]
+
+   AT_refGene.txt [FILE]        GenePred file
+   AT_refGeneMrna.fa [FILE]     transcript FASTA file
+   snv.AT_multianno.txt [FILE]  SNVs multianno file
+   snv.AT_multianno.vcf [FILE]  SNVs annotated VCF file
+   snv.avinput [FILE]           SNVs input file
+   sv.AT_multianno.txt [FILE]   SVs multianno file 
+   sv.AT_multianno.vcf [FILE]   SVs annotated VCF file
+   sv.avinput [FILE]            SVs input file
+      
+
+         
 Example:
  
- 1) bsatos prepar --Pp1 P_1.fastq --Pp2 P_2.fastq --Mp1 M_1.fastq --Mp2 M_fastq --genome genome.fasta --gtf gene.gtf --prefix prepar
+ 1) bsatos prepar --pf1 P_1.fastq --pf2 P_2.fastq --mf1 M_1.fastq --mf2 M_fastq --r genome.fasta --gtf gene.gtf --o prepar
  OR
- 2) bastos prepar --Pbam P.bam --Mbam M.bam --genome genome.fasta --gtf gene.gtf --prefix prepar 
+ 2) bastos prepar --pb P.bam --mb M.bam --r genome.fasta --gtf gene.gtf --o prepar 
+
 
 
 Users could use clean reads (fastq files) as input 
 
-./bsatos  prepar --Pp1 <P fastq1> --Pp2 <P fastq2> --Mp1 <M fastq1> --Mp2 <M fastq2> --genome <reference> --gtf <genome gtf file>  --prefix <outputPrefix>  
+./bsatos  prepar --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --r <reference> --gtf <genome gtf file>  --o <outputPrefix>  
 
 OR
 
@@ -68,7 +112,7 @@ https://github.com/lh3/bwa
 Bowtie2
 http://bowtie-bio.sourceforge.net/bowtie2/
 
-./bastos prepar --Pbam <P bam file> --Mbam <M bam file> --genome <reference>  --prefix <outputPrefix> --gtf <genome gtf file>
+./bastos prepar --pb <P bam file> --mb <M bam file> --r <reference>  --o <outputPrefix> --gtf <genome gtf file>
 
 ------------------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------
@@ -76,32 +120,74 @@ http://bowtie-bio.sourceforge.net/bowtie2/
 
 == extracting reads counts data of two extreme pools based on the three segregation pattern respectively.   
 
+
 Usage: bastos prep [options]
          
         
-Options:  
-          --Hp1       paired-end1 fastq file from high extreme pool  [FASTQ format]
-          --Hp2       paired-end1 fastq file from high extreme pool  [FASTQ format]
-          --Lp1       paired-end1 fastq file from low extreme pool   [FASTQ format]
-          --Lp2       paired-end1 fastq file from low extreme pool   [FASTQ format]
-          --Hbam      pre-aligned bam file from high extreme pool    [Not required, if --Hp1 & --Hp2] 
-          --Lbam      pre-aligned bam file from low extreme pool     [Not required, if --Lp1 & --Lp2]
-          --genome    reference genome [FASTA format]
-          --g1        G1 file from prepar step  
-          --g2        G2 file from prepar step          
-          --g3        G3 file from prepar step           
-          --oprefix   output dir name prefix
+Options:  --hf1  FILE     paired-end1 fastq file from high extreme pool  [FASTQ format]
+          --hf2  FILE     paired-end1 fastq file from high extreme pool  [FASTQ format]
+          --lf1  FILE     paired-end1 fastq file from low extreme pool   [FASTQ format]
+          --lf2  FILE     paired-end1 fastq file from low extreme pool   [FASTQ format]
+          --hb   FILE     pre-aligned bam file from high extreme pool    [Not required, if --Hp1 & --Hp2] 
+          --lb   FILE     pre-aligned bam file from low extreme pool     [Not required, if --Lp1 & --Lp2]
+          --r    FILE     reference genome [FASTA format]
+          --g1   FILE     G1 file from prepar step  
+          --g2   FILE     G2 file from prepar step          
+          --g3   FILE     G3 file from prepar step           
+          --o    FILE     output dir name prefix [prep]
 
+
+
+Aligment Options:
+
+           --t2   INT        number of threads [1]
+
+SNV Calling Options:
+
+           --aq2  INT        skip alignments with mapQ smaller than INT [30]
+
+SNV filtering Options:
+
+           --cov  INT        average sequencing coverage [30] 
+           --sq2  INT        skip SNVs with phred-scaled quality smaller than [30]
+           --pn   INT        reads counts of minor allele should greater than INT [3]
+
+
+Outputs:
+
+ prefix_dir [DIR] 
+
+     g1.res   [FILE]   read counts with different alleles from H & L pools in G1 type loci 
+     g2.res   [FILE]   read counts with different alleles from H & L pools in G2 type loci 
+     g3.res   [FILE]   read counts with different alleles from H & L pools in G3 type loci
+
+    
+ File format:
+
+
+  Chromosome	Position     H_REF	H_ALT	L_REF	L_ALT		
+   Chr01         11000       10           1      1        10
+    .              .          .		  .      .        .
+    .              .          .           .      .        .
+    .              .          .           .      .        .
+
+
+Chromosome: the chromosome of markers   
+Position  : the positon in chromosome of markers
+H_REF     : read counts with REF alleles in H pool
+H_ALT     : read counts with ALT alleles in H pool 
+L_REF     : read counts with REF alleles in L pool 
+L_ALT     : read counts with ALT alleles in L pool
 
 Example:
 
 1)
-    bsatos prep --Hp1 H_1.fastq --Hp2 H_2.fastq --Lp1 L_1.fastq --Lp2 L_2.fastq --genome genome.fasta  --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --prefix prep
+    bsatos prep --hf1 H_1.fastq --hf2 H_2.fastq --lf1 L_1.fastq --lf2 L_2.fastq --r genome.fasta  --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --o prep
 
 OR
 
 2) 
-    bastos prep --Hbam H.bam --Lbam L.bam --genome genome.fasta --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --prefix prep 
+    bastos prep --hb H.bam --lb L.bam --r genome.fasta --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --o prep 
 
 
 --------------------------------------------------------------------------------------------------
@@ -114,19 +200,40 @@ OR
 
 Usage: bastos haplotype 
 
-   Option: 
-           --Pbam     pre-aligned bam file from pollen parent 
-           --Mbam     pre-aligned bam file from maternal parent
-           --Hbam     pre-aligned bam file from high extreme pool
-           --Lbam     pre-aligned bam file from high extreme pool
-           --genome   reference genome [FASTA format]
-           --phase2   use samtools algorithm or HAPCUT2 algorithm to assembly haplotype [default:T; T: samtools; F:HAPCUT2]   
-           --oprefix  output dir name prefix 
+   Option: --pb  FILE     pre-aligned bam file from pollen parent 
+           --mb  FILE     pre-aligned bam file from maternal parent
+           --hb  FILE     pre-aligned bam file from high extreme pool
+           --lb  FILE     pre-aligned bam file from low extreme pool
+           --r   FILE     reference genome [FASTA format]
+           --phase2  STR  use samtools algorithm or HAPCUT2 algorithm to assembly haplotype [default:T; T: samtools; F:HAPCUT2]   
+           --o  STR       output dir name prefix 
+
+
+
+SNP genotyping Options:
+
+           --dep  INT   skip SNPs with read depth smaller than INT [10]
+           --aq3  INT   skip alignment with mapQ smaller than INT  [20]
+           --vq3  INT   skip SNPs with phred-scaled quality smaller than INT [40]    
+
+Outputs:
+
+  P.bam_block   [FILE]      haplotype blocks of pollen parent
+  M.bam_block   [FILE]      haplotype blocks of maternal parent 
+  H.bam_block   [FILE]      haplotype blocks of High extreme pool
+  L.bam_block   [FILE]      haplotype blocks of Low extreme pool
+  merged.block  [FILE]      merged, corrected and patched haplotype blocks of pollen parent, maternal parent, High extreme pool and Low extreme pool
+  phase_P.bed   [FILE]      BED format haplotype information of pollen parent
+  phase_M.bed   [FILE]      BED format haplotype information of maternal parent
+  phase_H.bed   [FILE]      BED format haplotype information of High extreme parent
+  phase_L.bed   [FILE]      BED format haplotype information of Low extreme parent
+  overlapped.bed [FILE]     BED format haplotype information classified from two parents and two pools
+ 
+
 
 Example:
 
-    bsatos haplotype --Pbam P.bam --Mbam M.bam --Hbam H.bam --Lbam L.bam --genome genome.fasta --oprefix haplotype  
-
+    bsatos haplotype --pb P.bam --mb M.bam --hb H.bam --lb L.bam --r genome.fasta --o haplotype  
 
 ----------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------
@@ -137,18 +244,42 @@ Example:
 
 Usage:  bastos afd [options]
 
-  Options: 
-           --d      The statistic in the pipeline: ED/G value/SNP index; [ed/g/si]; default:g
-           --g1     G1 file from prep 
-           --g2     G2 file from prep 
-           --g3     G3 file> from prep 
-           --phase  phase block file from phase module
-           --prefix output dir name prefix 
+
+Options: 
+           --g1 FILE        read counts with different alleles from H & L pools in G1 type loci from prep module [required]
+           --g2 FILE        read counts with different alleles from H & L pools in G2 type loci from prep module [required]
+           --g3 FILE        read counts with different alleles from H & L pools in G3 type loci from prep module [required]
+           --h  FILE        merged, corrented and patched haplotype block file of two parents and two pools from haplotype module [required]
+           --o  STR         output dir name prefix [afd]
+
+Statistics Options:
+
+      --sd STR    the statistic method: ED/g/si [g]    
+      --w  INT    the sliding window size [1000000] 
+      --th  STR    Threshold selection method [N] 
+                                           1) N: Estimate parameters of the log-normal null-distribution. 
+                                           2) Y: medium plus 3-times standard deviation   
+      --m STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+
+Outputs:
+
+    *_g1.res_afd   [FILE]  G value (ED/SI) based G1 type loci and smoothed curve with different window in each chromosome 
+    *_g2.res_afd   [FILE]  G value (ED/SI) based G2 type loci and smoothed curve with different window in each chromosome
+    *_g3.res_afd   [FILE]  G value (ED/SI) based G3 type loci and smoothed curve with different window in each chromosome
+
+    g1.res.cal.out [FILE] G value (ED/SI) based G1 type loci and smoothed curve with different window across genome
+    g1.res.ad      [FILE] G value (ED/SI) based G1 type loci and smoothed curve with different window across genome with haplotype information 
+  
+    g2.res.cal.out [FILE] G value (ED/SI) based G2 type loci and smoothed curve with different window across genome
+    g2.res.ad      [FILE] G value (ED/SI) based G2 type loci and smoothed curve with different window across genome with haplotype information 
+
+    g3.res.cal.out [FILE] G value (ED/SI) based G3 type loci and smoothed curve with different window across genome
+    g3.res.ad      [FILE] G value (ED/SI) based G3 type loci and smoothed curve with different window across genome with haplotype information 
+     
 
 Example:
 
-   bsatos afd --d g --g1 P_M_G1 --g2 P_M_G2 --g3 P_M_G3 --phase merged.block --prefix afd 
-
+   bsatos afd --sd g --g1 g1.res --g2 g2.res --g3 g3.res --h merged.block --o afd --w 1000000
 
 ------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------
@@ -160,16 +291,46 @@ Example:
 Usage: bastos polish 
  
     Options: 
-             --d         The statistic in the pipeline: ED/G value/SNP index; [ed/g/si]; default:g
-             --oprefix   output dir name prefix
-             --g1        G1 file from afd step
-             --g2        G2 file from afd step
-             --g3        G3 file from afd step 
-             --phase     phase block file from phase module 
+             --o    STR       output dir name prefix [polish]
+             --gs1  FILE      smoothed curve base on G1 type loci across genome with haplotype information from afd module 
+             --gs2  FILE      smoothed curve base on G2 type loci across genome with haplotype information from afd module
+             --gs3  FILE      smoothed curve base on G3 type loci across genome with haplotype information from afd module
+             --h    FILE      merged haplotype block file from haplotype module 
+
+
+Statistics Options:
+
+      --sd  STR   the statistic method: ED/g/si [g]    
+      --w   INT   the sliding window size [1000000] 
+      --th  STR   Threshold selection method [N] 
+                                           1) N: Estimate parameters of the log-normal null-distribution. 
+                                           2) Y: medium plus 3-times standard deviation   
+      --m STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+
+
+
+Outputs:
+
+     g1.res.ad.polish [FILE]  read counts with different alleles in G1 type loci after polish 
+     g2.res.ad.polish [FILE]  read counts with different alleles in G2 type loci after polish
+     g3.res.ad.polish [FILE]  read counts with different alleles in G3 type loci after polish
+
+     *_g1.res.ad_afd  [FILE]  smoothed curve with different window in each chromosome based on polished read counts of G1 type loci
+     *_g2.res.ad_afd  [FILE]  smoothed curve with different window in each chromosome based on polished read counts of G2 type loci
+     *_g3.res.ad_afd  [FILE]  smoothed curve with different window in each chromosome based on polished read counts of G3 type loci
+
+     g1.res.ad.cal.out [FILE] smoothed curve across genome based on polished read counts of G1 type loci 
+     g2.res.ad.cal.out [FILE] smoothed curve across genome based on polished read counts of G2 type loci
+     g3.res.ad.cal.out [FILE] smoothed curve across genome based on polished read counts of G3 type loci
+      
+     g1.res.ad.ad  [FILE] smoothed curve with haplotype information based on polished read counts of G1 type loci      
+     g2.res.ad.ad  [FILE] smoothed curve with haplotype information based on polished read counts of G2 type loci        
+     g3.res.ad.ad  [FILE] smoothed curve with haplotype information based on polished read counts of G3 type loci 
+
 
 Example:
 
-bsatos polish --d g --g1 g1.res.ad.ad --g2 g2.res.ad.ad --g3 g3.res.ad.ad --phase merged.block --prefix polish
+bsatos polish --sd g --gs1 g1.res.ad --gs2 g2.res.ad --gs3 g3.res.ad --h merged.block --o polish
                  
 ------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------
@@ -178,21 +339,38 @@ bsatos polish --d g --g1 g1.res.ad.ad --g2 g2.res.ad.ad --g3 g3.res.ad.ad --phas
 
 == judge and pick up QTLs from three types of peaks
 
+
 Usage: bastos qtl_pick [options]   
      
-     Options: 
-              --oprefix          output dir name prefix
-              --g1               G1 file from polish step 
-              --g2               G2 file from polish step
-              --g3               G3 file from polish step
-              --v                annotated SNVs file from prepar step
-              --sv               annotated SVs file from prepar step
-              --gtf              gene.gtf file                             
-              --hap              haplotye file file from haplotype step 
+     
+     Options: --o        STR        output dir name prefix
+              --gp1      FILE       smoothed curve base on G1 type loci across genome with haplotype information from polish module 
+              --gp2      FILE       smoothed curve base on G2 type loci across genome with haplotype information from polish module
+              --gp3      FILE       smoothed curve base on G3 type loci across genome with haplotype information from polish module
+              --v        FILE       annotated SNVs file from prepar step
+              --sv       FILE       annotated SVs file from prepar step
+              --gtf      FILE       gene.gtf file                             
+              --h        FILE       haplotye file file from haplotype step 
+              --q        INT        mininum phred-scaled quality score [30]         
+              --pr       INT        promoter region [2000]
+Outputs:
+
+       qtl     [FILE]         detected QTLs list file 
+       *.pdf   [FILE]         G value/ED/SI profiles across each chromosome (*:chromosome) 
+       g1_hap  [FILE]         haplotype information in G1 type loci 
+       g2_hap  [FILE]         haplotype information in G2 type loci
+       g2_hap  [FILE]         haplotype information in G3 type loci
+       gene.bed [FILE]        gene bed file 
+       *.gene   [FILE]        gene list located in the QTL regions (*: QTL accession)
+       *.hap  [FILE]          haplotype information located in the QTL regions (*:QTL accession)
+       *.snv [FILE]           screened SNVs based on genetic rules located in the QTL regions (*: QTL accession)  
+       *.sv [FIE]             screened SNVs based on genetic rules located in the QTL regions （*： QTL accession)  
+    
+
 
 Example:
 
-  bsatos qtl_pick --oprefix qtl_pick --g1 g1.res.ad.ad --g2 g2.res.ad.ad --g3 g3.res.ad.ad -v snv.AT_multianno.txt --sv sv.AT_multianno.txt --gtf gene.gtf --hap merged.block
+  bsatos qtl_pick --o qtl_pick --gp1 g1.res.ad.ad --gp2 g2.res.ad.ad --gp3 g3.res.ad.ad -v snv.AT_multianno.txt --sv sv.AT_multianno.txt --gtf gene.gtf --h merged.block
 
 -----------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------
@@ -200,33 +378,110 @@ Example:
 === ./bsatos script
 === write a bash-script for all the data processing
 
+
+ 
 Usage: bsatos script [options]  
 
-   
- Options: 
-         --oprefix: the prefix of the result folder
-         --genome:  the genome fasta file
-         --gtf:     the gtf file of the genes
-         --pf1:     the paired-end1 fastq file of the pollen parent    | |    | --pb  :  BAM file of the pollen parent
-         --pf2:     the paired-end2 fastq file of the pollen parent    | |    |
-         --mf1:     the paired-end1 fastq file of the maternal parent  | |    | --mb  :  BAM file of the maternal parent 
-         --mf2:     the paired-end2 fastq file of the maternal parent  | | OR |     
-         --hf1:     the paired-end1 fastq file of the H pool reads     | |    | --hb  :  BAM file of the H pool 
-         --hf2:     the paired-end2 fastq file of the H pool reads     | |    |
-         --lf1:     the paired-end1 fastq file of the L pool reads     | |    | --lb  :  BAM file of the L pool
-         --lf2:     the paired-end2 fastq file of the L pool reads     | |    |
+  Options: 
+         --oprefix STR       the prefix of the result folder [script] 
+         --r       FILE      the genome fasta file [fasta]
+         --gtf     FILE      the GTF/GFF file of the genes
+         --pf1     FILE      the paired-end1 fastq file of the pollen parent    | |    | --pb FILE  BAM file of the pollen parent
+         --pf2     FILE      the paired-end2 fastq file of the pollen parent    | |    |
+         --mf1     FILE      the paired-end1 fastq file of the maternal parent  | |    | --mb FILE  BAM file of the maternal parent 
+         --mf2     FILE      the paired-end2 fastq file of the maternal parent  | | OR |     
+         --hf1     FILE      the paired-end1 fastq file of the H pool reads     | |    | --hb FILE  BAM file of the H pool 
+         --hf2     FILE      the paired-end2 fastq file of the H pool reads     | |    |
+         --lf1     FILE      the paired-end1 fastq file of the L pool reads     | |    | --lb FILE  BAM file of the L pool
+         --lf2:    FILE      the paired-end2 fastq file of the L pool reads     | |    |
  
+
+1) prepar step options:  
+
+Aligment Options:
+
+           --t  INT        number of threads [1]
+
+SNV Calling Options:
+
+           --aq  INT       skip alignments with mapQ smaller than INT [30]
+
+SV Calling Options:
+          
+           --vq INT        skip alignments with mapQ smaller than INT [30]
+
+SNV filtering Options:
+
+           --d  INT        skip SNVs with reads depth smaller than INT [10]   
+           --sq INT        skip SNVs with phred-scaled quality smaller than [30]
+
+2) prep step options:
+
+Aligment Options:
+
+           --t2   INT        number of threads [1]
+
+SNV Calling Options:
+
+           --aq2  INT        skip alignments with mapQ smaller than INT [30]
+
+SNV filtering Options:
+
+           --cov  INT        average sequencing coverage [30] 
+           --sq2  INT        skip SNVs with phred-scaled quality smaller than [30]
+           --pn   INT        reads counts of minor allele should greater than INT [3]
+
+3) haplotype step options:
+
+           --phase2   use samtools algorithm or HAPCUT2 algorithm to assembly haplotype [default:T; T: samtools; F:HAPCUT2]
+          
+ SNP genotyping Options:
+
+           --dep  INT   skip SNPs with read depth smaller than INT [10]
+           --aq3  INT   skip alignment with mapQ smaller than INT  [20]
+           --vq3  INT   skip SNPs with phred-scaled quality smaller than INT [40]    
+
+4) afd step options:
+
+Statistics Options:
+
+      --sd  STR    the statistic method: ED/g/si [g]    
+      --w   INT    the sliding window size [1000000] 
+      --th  STR    Threshold selection method [N] 
+                                           1) N: Estimate parameters of the log-normal null-distribution. 
+                                           2) Y: medium plus 3-times standard deviation   
+      --m   STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+
+
+5) polish step options:
+
+Statistics Options:
+
+      --sd  STR    the statistic method: ED/g/si [g]    
+      --w   INT    the sliding window size [1000000] 
+      --th  STR   Threshold selection method [N] 
+                                           1) N: Estimate parameters of the log-normal null-distribution. 
+                                           2) Y: medium plus 3-times standard deviation   
+      --m   STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+
+
+6) qtl_pick options:
+
+      --q   INT        mininum phred-scaled quality score [30]         
+      --pr  INT        promoter region [2000]
+ 
+
 
 Example:
 
 1) Use reads files to run bastos
  
-  bastos script --oprefix result --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --pf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz > script.sh  
+  bastos script --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz > script.sh  
 
 2) Use pre-aligned BAMs files to run bastos
 
- bastos script --oprefix result --genome genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lh L.bam > script.sh 
-    
+ bastos script --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam > script.sh 
+
 ----------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------
 
