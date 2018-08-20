@@ -9,13 +9,21 @@ The application of BASTOS to map key genes associated with apple acidity.
 # 2) data download
  
  1. Paired reads from high fruit apple acidity pool
+
           SRR7508321
+
  2. Paired reads from low fruit apple acidity pool
+
           SRR7508320
- 3. Paried reads from pollen parent 
+
+ 3. Paried reads from pollen parent
+ 
           SRR7510381
+
  4. Paried reads from maternal parent
+
           SRR7510382
+
  5. Download reference genome file and gtf file
 
  gene.gtf:
