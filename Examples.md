@@ -37,14 +37,10 @@ The application of BASTOS to map key genes associated with apple acidity.
 
 # 3) run BASTOS script to get results using only one-step 
                                 
-    1. generate bash script.
 
-    ./bsatols script --o result_folder --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz >script.sh
+    ./bsatols script --o result_folder --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz
 
-    2. run bash script 
-    
-     sh ./script.sh
-    
+
 --------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------   
@@ -88,14 +84,9 @@ The application of BASTOS to map key genes associated with apple acidity.
 
 # 3) run BASTOS script to get results using only one-step 
                                 
-    1. generate bash script.
 
-    ./bsatols script --o result_folder --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 R_1.fastq.gz --hf2 R_2.fastq.gz --lf1 S_1.fastq.gz --lf2 S_2.fastq.gz >script.sh
+    ./bsatols script --o result_folder --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 R_1.fastq.gz --hf2 R_2.fastq.gz --lf1 S_1.fastq.gz --lf2 S_2.fastq.gz 
 
-    2. run bash script 
-    
-     sh ./script.sh
-    
 
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
@@ -147,14 +138,9 @@ The data come from reads files of examples 2 above.
 
 # 3) run BASTOS script to get results using only one-step 
                                 
-    1. generate bash script
 
-    ./bsatos script --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam > script.sh
 
-    2. run bash script 
-    
-     sh ./script.sh
-    
+    ./bsatos script --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
 
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
