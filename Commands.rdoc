@@ -22,7 +22,11 @@ Command:
          afd         calculate and filter allele frequency difference between two extreme pools
          polish      polish candidate QTLs region and remove nosiy makers based on haplotype information
          qtl_pick    judge and pick up QTLs from three types of peaks
-         script      write a bash-script for all the data processing”
+         igv         generate files for Integrative Genomics Viewer  
+         script      write a bash-script for all the data processing
+
+         
+         
 
 ---------------------------------------------------------------------------------  
 ---------------------------------------------------------------------------------
@@ -256,10 +260,7 @@ Statistics Options:
 
       --sd STR    the statistic method: ED/g/si [g]    
       --w  INT    the sliding window size [1000000] 
-      --th  STR    Threshold selection method [N] 
-                                           1) N: Estimate parameters of the log-normal null-distribution. 
-                                           2) Y: medium plus 3-times standard deviation   
-      --m STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+      --fn INT   batches for smoothing ;ther smaller the faster, but more memory [20] 
 
 Outputs:
 
@@ -296,21 +297,15 @@ Usage: bastos polish
              --gs2  FILE      smoothed curve base on G2 type loci across genome with haplotype information from afd module
              --gs3  FILE      smoothed curve base on G3 type loci across genome with haplotype information from afd module
              --h    FILE      merged haplotype block file from haplotype module 
-
+             --fdr  INT       FDR threshold for the polishing [0.01]
 
 Statistics Options:
 
       --sd  STR   the statistic method: ED/g/si [g]    
       --w   INT   the sliding window size [1000000] 
-      --th  STR   Threshold selection method [N] 
-                                           1) N: Estimate parameters of the log-normal null-distribution. 
-                                           2) Y: medium plus 3-times standard deviation   
-      --m STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
-
-
+      --fn  INT    batches for smoothing ;ther smaller the faster, but more memory [20] 
 
 Outputs:
-
      g1.res.ad.polish [FILE]  read counts with different alleles in G1 type loci after polish 
      g2.res.ad.polish [FILE]  read counts with different alleles in G2 type loci after polish
      g3.res.ad.polish [FILE]  read counts with different alleles in G3 type loci after polish
@@ -353,6 +348,8 @@ Usage: bastos qtl_pick [options]
               --h        FILE       haplotye file file from haplotype step 
               --q        INT        mininum phred-scaled quality score [30]         
               --pr       INT        promoter region [2000]
+              --fdr      INT       FDR threshold for the polishing [0.01]
+
 Outputs:
 
        qtl     [FILE]         detected QTLs list file 
@@ -447,10 +444,7 @@ Statistics Options:
 
       --sd  STR    the statistic method: ED/g/si [g]    
       --w   INT    the sliding window size [1000000] 
-      --th  STR    Threshold selection method [N] 
-                                           1) N: Estimate parameters of the log-normal null-distribution. 
-                                           2) Y: medium plus 3-times standard deviation   
-      --m   STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
+      --fn  INT    batches for smoothing ;ther smaller the faster, but more memory [20] 
 
 
 5) polish step options:
@@ -458,29 +452,26 @@ Statistics Options:
 Statistics Options:
 
       --sd  STR    the statistic method: ED/g/si [g]    
-      --w   INT    the sliding window size [1000000] 
-      --th  STR   Threshold selection method [N] 
-                                           1) N: Estimate parameters of the log-normal null-distribution. 
-                                           2) Y: medium plus 3-times standard deviation   
-      --m   STR      Smooth curve using multi-window size. Y: YES; N: NO [Y] 
-
+      --w   INT    the sliding window size [1000000]      
+      --fn  INT    batches for smoothing ;ther smaller the faster, but more memory [20] 
+      --fdr INT    FDR threshold for the polishing [0.01]
 
 6) qtl_pick options:
 
       --q   INT        mininum phred-scaled quality score [30]         
       --pr  INT        promoter region [2000]
- 
+     --fdr  INT        FDR threshold for the polishing [0.01]
 
 
 Example:
 
 1) Use reads files to run bastos
  
-  bastos script --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz > script.sh  
+  bastos script --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
 
 2) Use pre-aligned BAMs files to run bastos
 
- bastos script --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam > script.sh 
+ bastos script --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
 
 ----------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------
