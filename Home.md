@@ -76,42 +76,7 @@ BAM files
 
 run:
 
-## ./bsatos.pl script --o  result_dir --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
-
-\# change script to be executable:
-
-
-
-
------------------------------------------------------------------------------------------------------------
------------------------------------------------------------------------------------------------------------
-
-### The BSATOS script
-
-Write a bash script for BASTOS pipeline stringing together 'prepar', 'prep', 'phase', 'afd', 'polish','qtl_pick' and 'igv'
-
-https://github.com/maypoleflyn/BSATOS/wiki/Commands
-
-
-
-
-
-
- 
-
-
-
-   
-
-
-
-
-
-
-
-
-
-
+## ./bsatos.pl all --o  result_dir --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
 
 
 
