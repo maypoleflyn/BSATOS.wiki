@@ -23,7 +23,7 @@ Command:
          polish      polish candidate QTLs region and remove nosiy makers based on haplotype information
          qtl_pick    judge and pick up QTLs from three types of peaks
          igv         generate files for Integrative Genomics Viewer  
-         script      write a bash-script for all the data processing
+         all         do prepar, prep, haplotype, afd, polish, qtl_pick and igv in turn
 
          
          
@@ -372,15 +372,13 @@ Example:
 -----------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------
 
-=== ./bsatos script
-=== write a bash-script for all the data processing
+=== ./bsatos all
+=== do prepar, prep, haplotype, afd, polish, qtl_pick and igv in turn
 
-
- 
-Usage: bsatos script [options]  
+Usage: bsatos all [options]  
 
   Options: 
-         --oprefix STR       the prefix of the result folder [script] 
+         --oprefix STR       the prefix of the result folder [all] 
          --r       FILE      the genome fasta file [fasta]
          --gtf     FILE      the GTF/GFF file of the genes
          --pf1     FILE      the paired-end1 fastq file of the pollen parent    | |    | --pb FILE  BAM file of the pollen parent
@@ -391,7 +389,13 @@ Usage: bsatos script [options]
          --hf2     FILE      the paired-end2 fastq file of the H pool reads     | |    |
          --lf1     FILE      the paired-end1 fastq file of the L pool reads     | |    | --lb FILE  BAM file of the L pool
          --lf2:    FILE      the paired-end2 fastq file of the L pool reads     | |    |
- 
+         --log1    FILE      prepar module log file [prepar.log] 
+         --log2    FILE      prep module log file [prep.log]
+         --log3    FILE      haplotype log file [haplotype.log]
+         --log4    FILE      afd module log [afd.log]
+         --log5    FILE      polish module log file [polish.log]
+         --log6    FILE      qtl_pick module log file [qtl_pick.log]
+         --log     FILE      script module log [script.log]
 
 1) prepar step options:  
 
@@ -444,34 +448,34 @@ Statistics Options:
 
       --sd  STR    the statistic method: ED/g/si [g]    
       --w   INT    the sliding window size [1000000] 
-      --fn  INT    batches for smoothing ;ther smaller the faster, but more memory [20] 
-
+      --fn  INT    batches for smoothing; the smaller the faster but more memory[20]
 
 5) polish step options:
 
 Statistics Options:
 
       --sd  STR    the statistic method: ED/g/si [g]    
-      --w   INT    the sliding window size [1000000]      
-      --fn  INT    batches for smoothing ;ther smaller the faster, but more memory [20] 
-      --fdr INT    FDR threshold for the polishing [0.01]
+      --w   INT    the sliding window size [1000000] 
+      --fn  INT    batches for smoothing; the smaller the faster but more memory[20]
 
 6) qtl_pick options:
 
       --q   INT        mininum phred-scaled quality score [30]         
       --pr  INT        promoter region [2000]
-     --fdr  INT        FDR threshold for the polishing [0.01]
+      
 
 
 Example:
 
 1) Use reads files to run bastos
  
-  bastos script --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
+  bastos all --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz 
 
 2) Use pre-aligned BAMs files to run bastos
 
- bastos script --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
+ bastos all --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam  
+
+ 
 
 ----------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------
