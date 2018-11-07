@@ -6,7 +6,7 @@
  
 Running bsatos without any parameter
 
-===   ./bsatos
+===   bsatos
 
 will provide the list of commands bsatos support.
 
@@ -31,7 +31,7 @@ Command:
 ---------------------------------------------------------------------------------  
 ---------------------------------------------------------------------------------
 
-=== ./bsatos  prepar
+=== bsatos  prepar
  
 == prepare the parent data including SNVs and SVs calling, annotation, filtering and separating based on different segragation patterns. 
 
@@ -101,7 +101,7 @@ Example:
 
 Users could use clean reads (fastq files) as input 
 
-./bsatos  prepar --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --r <reference> --gtf <genome gtf file>  --o <outputPrefix>  
+ bsatos  prepar --pf1 <P fastq1> --pf2 <P fastq2> --mf1 <M fastq1> --mf2 <M fastq2> --r <reference> --gtf <genome gtf file>  --o <outputPrefix>  
 
 OR
 
@@ -116,7 +116,7 @@ https://github.com/lh3/bwa
 Bowtie2
 http://bowtie-bio.sourceforge.net/bowtie2/
 
-./bastos prepar --pb <P bam file> --mb <M bam file> --r <reference>  --o <outputPrefix> --gtf <genome gtf file>
+ bastos prepar --pb <P bam file> --mb <M bam file> --r <reference>  --o <outputPrefix> --gtf <genome gtf file>
 
 ------------------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------
@@ -197,7 +197,7 @@ OR
 --------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------
 
-=== ./bsatos haplotype  
+===  bsatos haplotype  
 
 == construct haplotype block 
 
@@ -242,7 +242,7 @@ Example:
 ----------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------
 
-=== ./bsatos afd 
+===  bsatos afd 
 
 == calculate and filter allele frequency difference between two extreme pools [ED/g value/SNP index] and smooth the afd/ed/si/g value
 
