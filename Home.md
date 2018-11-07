@@ -53,7 +53,6 @@ BSATOS will create several files and folders during its execution. See below for
 
 \#Demo data
 
-You could try out the public dataset Apple acid as BSATOS.
 
  1) download reads (fastq) OR download reads alignment (BAM file) from two extreme pools 
 
@@ -64,7 +63,7 @@ Fatsq files from two extremes
 
 OR 
 
-BAM files 
+BAM files: 
  
     https://drive.google.com/open?id=1WpVfhYrpxnfr6Fxt-wBhDatUJwvg6jYi 
 
