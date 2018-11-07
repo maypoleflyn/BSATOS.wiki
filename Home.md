@@ -22,9 +22,39 @@ https://github.com/maypoleflyn/BSATOS/releases
 
 https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
-### Quick start
+
+###quick start
 
 Let's assume that BASTOS is installed 
+
+
+## Running BSATOS
+
+The BSATOS container can be run using:
+
+docker run -i -t bsatos /bin/bash 
+
+Once the container is started, BSATOS can be run with:
+
+bsatos
+ 
+which will give a list of possible commands and a command line guide. All the steps of the pipeline can be manually run one after the other, but we recommend to launch the full pipeline with:
+ 
+bsatos all
+
+which will create a bash script with all the commands of the pipeline that can then be invoked to run the whole analysis process.
+
+We recommend to run the BSATOS container with the following command:
+
+docker run --rm --user=$(id -u):$(id -g) -v local_folder:/BSATOS/data -i -t bsatos /bin/bash
+
+where local_folder is a folder in the local machine that contains all the data. This folder would be mounted, within the BSATOS container, in /BSATOS/data and the owner of the data would be the local user. 
+
+BSATOS will create several files and folders during its execution. See below for a description of all the files.
+
+
+
+
 
 \#Demo data
 
