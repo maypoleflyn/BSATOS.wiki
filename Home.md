@@ -23,12 +23,11 @@ https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
 Let's assume that BASTOS is installed 
 
-
-### Running BSATOS
+Running BSATOS
 
 The BSATOS container can be run using:
 
-**docker run -i -t bsatos /bin/bash **
+docker run -i -t bsatos /bin/bash 
 
 Once the container is started, BSATOS can be run with:
 
