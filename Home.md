@@ -14,10 +14,6 @@ bulked-segregant analyis tools for outbreeding species(BSATOS) is developed by D
 To improve the gene mapping efficiency of next generation sequencing-based segregant analysis (BSA) in outbreeding species and realize the rapid candidate gene mining based on multi-omics data, bulked segregant analysis tools for outbreeding species (BSATOS) was developed. Different from the classic two-way pseudo-testcross (PT) strategy, Local phased 3-way BSA mapping strategy was introduced to use three type of segregate makers unbiased. After comparing different statistical methods to evaluate the allele frequency difference, G value method was selected(Paul M. Magwene 2011). Multi-round G value screening and multi-omics data based gene mining were also integrated.
 
 
-## Download
-
-https://github.com/maypoleflyn/BSATOS/releases
-
 ### Installation
 
 https://github.com/maypoleflyn/BSATOS/wiki/Installation
@@ -28,7 +24,7 @@ https://github.com/maypoleflyn/BSATOS/wiki/Installation
 Let's assume that BASTOS is installed 
 
 
-## Running BSATOS
+### Running BSATOS
 
 The BSATOS container can be run using:
 
