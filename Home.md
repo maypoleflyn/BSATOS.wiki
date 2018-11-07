@@ -19,7 +19,7 @@ To improve the gene mapping efficiency of next generation sequencing-based segre
 https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
 
-###quick start
+### ## # quick start
 
 Let's assume that BASTOS is installed 
 
