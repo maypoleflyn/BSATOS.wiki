@@ -8,7 +8,7 @@ We distribute BSATOS as a convenient dockerfile, which can be downloaded from:
 
 https://github.com/maypoleflyn/BSATOS/blob/master/Dockerfile.
 
-Assuming to have docker correctly installed (more info here: https://docs.docker.com/ ) 
+Assuming to have docker correctly installed (more info here: https://docs.docker.com/ ). 
 To install BSATOS, users just have to download the Docker file and save it in a folder of their liking. From that folder, the docker can be built, in Linux, with:
 
 **docker build -t bsatos .**
