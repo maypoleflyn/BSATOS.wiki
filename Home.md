@@ -51,37 +51,24 @@ BSATOS will create several files and folders during its execution. See below for
 
 
 
-\#Demo data
+# Demo data1
 
 
- 1) download reads (fastq) OR download reads alignment (BAM file) from two extreme pools 
+ 1) reads alignment (BAM file) from two extreme pools (High pool and Low pool) 
 
-Fatsq files from two extremes
- 
-     H_1.fastq.gz H_2.fastq.gz    
-     L_1.fastq.gz L_2.fastq.gz      
-
-OR 
-
-BAM files: 
- 
+    H.bam:
     https://drive.google.com/open?id=1WpVfhYrpxnfr6Fxt-wBhDatUJwvg6jYi 
-
+ 
+    L.bam:
     https://drive.google.com/open?id=1rvdlxQ9teyyrdg9Wx8WiCMYLTPXe5-Zc 
 
 
- 2) download reads (fastq) OR download reads alignment (BAM file) from two parents.
+ 2) download reads alignment (BAM file) from two parents (pollen parent and maternal parent)
 
-Fatsq files from two parents
-
-      P_1.fastq.gz P_2.fastq.gz
-      M_1.fastq.gz M_2.fastq.gz
-OR  
-
-BAM files
-
+   M.bam
    https://drive.google.com/open?id=1d3g5bH0zrnLJimVzItmuL4tU5ZzrYbFV
 
+   P.bam
    https://drive.google.com/open?id=1vO6to2wONCffxyFJPcky1aMIfQGSS1DJ
  
 
@@ -96,14 +83,36 @@ BAM files
 
 ## BSATOS processes
 
-\# generate the bash script for processing:
-
 run:
-
-**bastos all --o result --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz**
-
-OR
 
 **bastos all --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam** 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Demo data2
+
+1) download data 
+    
+  https://drive.google.com/open?id=18QaBB7c74JBoUk0q1iSiAv4-LyHOTzXn
+
+and you will find H.bam (pre-aligned BAM file from High pool), L.bam (pre-aligned BAM file from Low pool), M.bam (pre-aligned BAM file from maternal parent) and P.bam (pre-aligned BAM file from pollen parent). 
+
+2) run 
+
+**bastos all --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam**
+  
+
+
+ 
 
