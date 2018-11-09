@@ -45,7 +45,7 @@ We recommend to run the BSATOS container with the following command:
 
 where local_folder is a folder in the local machine that contains all the data. This folder would be mounted, within the BSATOS container, in /BSATOS/data and the owner of the data would be the local user. 
 
-BSATOS will create several files and folders during its execution. See below for a description of all the files.
+BSATOS will create several files and folders during its execution. See documentation (https://drive.google.com/open?id=1lUIlS3-tC181wzCqwDIqTKoz53nL9Rhm) for a description of all the files.
 
 
 
