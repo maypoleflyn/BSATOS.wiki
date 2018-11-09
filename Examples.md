@@ -140,7 +140,7 @@ The data come from reads files of examples 2 above.
                                 
 
 
-    ./bsatos script --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
+    ./bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
 
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
