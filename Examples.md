@@ -1,6 +1,8 @@
 ### Examples 1:
 
-The application of BASTOS to map key genes associated with apple acidity.
+The application of BASTOS to map key genes associated with apple acidity (Jia et al.2018).
+
+
 
 # 1) BSATOS installation 
 
