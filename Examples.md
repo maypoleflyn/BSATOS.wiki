@@ -148,6 +148,52 @@ bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.b
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 
+**Example 4:**
+
+Quick test: in order to demonstrate the functionality of BSATOS, we hereby provide the results (and alignments) of the tool on a smaller dataset (apple ring rot, see in Example 2). We used the the aligned reads (BAMs) files of Chromosome 10.  
+
+# 1) BSATOS installation 
+
+ https://github.com/maypoleflyn/BSATOS/wiki/Installation
+
+# 2) data download
+ 
+ 1. BAM file from resistant pool (H pool), including only chromosome 10 
+    
+   H.bam:
+   https://pan.baidu.com/s/1dqokwdZpWFHoZTKUKZGoEw
+
+ 2. BAM file from susceptible pool (L pool), including only chromosome 10
+
+   L.bam:
+   https://pan.baidu.com/s/1YxntgsnlD2473iuDFSoMiw 
+
+ 3. BAM file from pollen parent including only chromosome 10
+
+   P.bam:
+   https://pan.baidu.com/s/1l7nbIY6qQjJ4STuGZFCTmA 
+  
+ 4. BAM file from maternal parent including only chromosome 10
+
+   M.bam:
+   https://pan.baidu.com/s/1Q1Zn1KRx7MzsytN88wif4w 
+
+ 5. Download reference genome file and gtf file
+
+ gene.gtf:
+https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ 
+
+ genome.fasta:
+https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
+
+
+# 3) run BASTOS script to get results using only one-step 
+                                
+bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
+
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
 
 
 
