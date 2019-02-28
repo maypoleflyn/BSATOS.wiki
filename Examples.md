@@ -144,6 +144,11 @@ https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
                                 
 bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
 
+
+ # 4)  The processing result could be found:
+
+ https://pan.baidu.com/s/10-cws2WwWW78jsL9v5mmwg 
+
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
@@ -191,6 +196,10 @@ https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
                                 
 bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
 
+
+# 4) the processing result of BSATOS could be found:
+
+ https://pan.baidu.com/s/10o06Io4MDKAD3M4yRC-_vw 
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
