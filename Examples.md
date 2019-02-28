@@ -101,7 +101,7 @@ L pool: SRR7510380
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 
-Example 3:
+# **Example 3:**
 
 Quick test: in order to demonstrate the functionality of BSATOS, we hereby provide the results (and alignments) of the tool on a smaller dataset (apple ring rot, see in Example 2). We used the the aligned reads (BAMs) files of Chromosome 6.  
 
