@@ -20,8 +20,9 @@ Installation:
 
       export PATH=$PATH:/path/to/BSATOS/
 
-      export PATH=$PATH:/path/to/BSATOS/scripts/ 
-       
+      export PATH=$PATH:/path/to/BSATOS/scripts/
+ 
+      chmod 777  /path/to/BSATOS/scripts/*
 
 
 **2) Docker**
