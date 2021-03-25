@@ -17,10 +17,7 @@ Installation:
        
 
 
-
-
-
-**2) Docker  **
+**2) Docker**
 
 We distribute BSATOS as a convenient dockerfile, which can be downloaded from: 
 
