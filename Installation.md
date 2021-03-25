@@ -24,6 +24,8 @@ Installation:
  
       chmod 777  /path/to/BSATOS/scripts/*
 
+      chmod 777  /path/to/BSATOS/bsatos
+
 
 **2) Docker**
 
