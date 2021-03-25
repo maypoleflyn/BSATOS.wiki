@@ -1,6 +1,6 @@
 We have run BSATOS on Linux (CentOS, Ubuntu) and Mac (El Capitan v10.11.6) system .
 
-We distribute it as a convenient Dockerfile that automates the whole installation process 
+
 
 Installation: 
 
