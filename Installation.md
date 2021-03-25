@@ -7,12 +7,19 @@ Installation:
 **1) Run in Conda environment**
 
    1. Download the latest BSATOS:
+
       git clone https://github.com/maypoleflyn/BSATOS.git
+
    2. Find the yml file in the folder and run: 
+
       conda env create -f bsatos.yml
-      conda activate bsatos 
+
+      conda activate bsatos
+ 
    3. add BSATOS in the path
+
       export PATH=$PATH:/path/to/BSATOS/
+
       export PATH=$PATH:/path/to/BSATOS/scripts/ 
        
 
