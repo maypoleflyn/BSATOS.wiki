@@ -60,7 +60,7 @@ run:
 
 
 
-# Demo data2
+# Demo data2 (demo2_chr10)
 
 1) download data from
     
