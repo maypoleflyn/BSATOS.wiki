@@ -9,7 +9,7 @@ Time:09/04/2018
 
 ## Introduction
 
-bulked-segregant analyis tools for outbreeding species(BSATOS) is developed by Dr.Shen Fei,from institute for horticultue plants,China Argicultural University.BSATOS is designed for NGS-based Bulked-segregant analysis for outbreeding species,includings fruits trees,such as apple,cirtus.
+Bulked Segregant Analyis Tools for outbreeding species(BSATOS) is developed by the institute for horticultue plants,China Argicultural University.BSATOS is designed for NGS-based Bulked-segregant analysis for outbreeding species,includings fruits trees,such as apple,cirtus. BSATOS can also sign genotype effect value to each marker and conduct prediction using limited markers.  
 
 To improve the gene mapping efficiency of next generation sequencing-based segregant analysis (BSA) in outbreeding species and realize the rapid candidate gene mining based on multi-omics data, bulked segregant analysis tools for outbreeding species (BSATOS) was developed. Different from the classic two-way pseudo-testcross (PT) strategy, Local phased 3-way BSA mapping strategy was introduced to use three type of segregate makers unbiased. After comparing different statistical methods to evaluate the allele frequency difference, G value method was selected(Paul M. Magwene 2011). Multi-round G value screening and multi-omics data based gene mining were also integrated.
 
@@ -38,35 +38,19 @@ BSATOS will create several files and folders during its execution. See documenta
 
 
 
-# Demo data1
+# Demo data1 (demo_chr06)
+  User could download the data from FTP ftp://bsatos.top/bsatos/demo1_chr06
 
+input_files:
 
- 1) reads alignment (BAM file) from two extreme pools (High pool and Low pool) 
+ 1. reads alignment (BAM file) from two extreme pools High pool (H.bam) and Low pool (L.bam) 
 
-    H.bam:
-    https://drive.google.com/open?id=1WpVfhYrpxnfr6Fxt-wBhDatUJwvg6jYi 
- 
-    L.bam:
-    https://drive.google.com/open?id=1rvdlxQ9teyyrdg9Wx8WiCMYLTPXe5-Zc 
+ 2. reads alignment (BAM file) from two parents pollen parent (P.bam) and maternal parent (M.bam)
 
-
- 2) download reads alignment (BAM file) from two parents (pollen parent and maternal parent)
-
-   M.bam
-   https://drive.google.com/open?id=1d3g5bH0zrnLJimVzItmuL4tU5ZzrYbFV
-
-   P.bam
-   https://drive.google.com/open?id=1vO6to2wONCffxyFJPcky1aMIfQGSS1DJ
- 
-
- 3) download genome fasta file
- 
-     https://drive.google.com/open?id=1fwYnAjlIzxgxZM49Ee9pP-_NmJrIEGXj
+ 3. genome fasta file
     
-     
- 4) download gene.gtf file 
+ 4. gene.gtf file 
 
-    https://drive.google.com/open?id=1O0qypwarUZJ4JU_jc-77cjXhpx3GkerJ
 
 ## BSATOS processes
 
@@ -76,22 +60,11 @@ run:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 # Demo data2
 
-1) download data 
+1) download data from
     
-  https://drive.google.com/open?id=18QaBB7c74JBoUk0q1iSiAv4-LyHOTzXn
+  ftp://bsatos.top/bsatos/demo2_chr10
 
 and you will find H.bam (pre-aligned BAM file from High pool), L.bam (pre-aligned BAM file from Low pool), M.bam (pre-aligned BAM file from maternal parent) and P.bam (pre-aligned BAM file from pollen parent). 
 
@@ -100,6 +73,4 @@ and you will find H.bam (pre-aligned BAM file from High pool), L.bam (pre-aligne
 **bastos all --o result --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam**
   
 
-
- 
 
