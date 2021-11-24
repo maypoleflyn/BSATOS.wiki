@@ -21,10 +21,12 @@ Installation:
       chmod 777  /path/to/BSATOS/scripts/*
 
       chmod 777  /path/to/BSATOS/bsatos
-    
+      
       export PATH=$PATH:/path/to/BSATOS/
 
       export PATH=$PATH:/path/to/BSATOS/scripts/
+      
+      R CMD INSTALL /path/to/BSATOS/scripts/dependancy/modeest_2.1.tar.gz
 
 
 
