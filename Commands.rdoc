@@ -24,7 +24,7 @@ Command:
          qtl_pick    judge and pick up QTLs from three types of peaks
          igv         generate files for Integrative Genomics Viewer  
          all         do prepar, prep, haplotype, afd, polish, qtl_pick and igv in turn
-
+         gs          sign genotype effect to each marker and conduct prediction
          
          
 
@@ -120,7 +120,7 @@ http://bowtie-bio.sourceforge.net/bowtie2/
 
 ------------------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------
-=== ./bsatos prep
+=== bsatos prep
 
 == extracting reads counts data of two extreme pools based on the three segregation pattern respectively.   
 
@@ -285,7 +285,7 @@ Example:
 ------------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------
 
-./bsatos polish 
+bsatos polish 
 
 === polish candidate QTLs region and remove nosiy makers based on haplotype information
 
@@ -330,7 +330,7 @@ bsatos polish --sd g --gs1 g1.res.ad --gs2 g2.res.ad --gs3 g3.res.ad --h merged.
 ------------------------------------------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------
 
-=== ./bsatos qtl_pick
+=== bsatos qtl_pick
 
 == judge and pick up QTLs from three types of peaks
 
@@ -372,7 +372,7 @@ Example:
 -----------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------
 
-=== ./bsatos all
+=== bsatos all
 === do prepar, prep, haplotype, afd, polish, qtl_pick and igv in turn
 
 Usage: bsatos all [options]  
@@ -480,6 +480,21 @@ Example:
 ----------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------
 
+== bsatos gs
+== sign genotype effect to each marker and conduct prediction
+
+Usage: bastos gs [options]
+         
+        
+Options:  
+          --gen  FILE     Genotype file
+          --phe  FILE     Phenotype file
+          --rou  INT      The rounds of calculate [1000]
+          --pre FLOAT    The trainning set in all the populations [0.6]
+          --o    STR      outputPrefix [gs]          
+Outputs:
+
+ gs_dir [DR]
 
 
 
