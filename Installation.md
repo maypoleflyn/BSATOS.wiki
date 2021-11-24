@@ -18,55 +18,13 @@ Installation:
  
    3. add BSATOS in the path
 
-      export PATH=$PATH:/path/to/BSATOS/
-
-      export PATH=$PATH:/path/to/BSATOS/scripts/
- 
       chmod 777  /path/to/BSATOS/scripts/*
 
       chmod 777  /path/to/BSATOS/bsatos
+    
+      export PATH=$PATH:/path/to/BSATOS/
 
-
-**2) Docker**
-
-We distribute BSATOS as a convenient dockerfile, which can be downloaded from: 
-
-https://github.com/maypoleflyn/BSATOS/blob/master/Dockerfile.
-
-Assuming to have docker correctly installed (more info here: https://docs.docker.com/ ). 
-To install BSATOS, users just have to download the Docker file and save it in a folder of their liking. From that folder, the docker can be built, in Linux, with:
-
-**docker build -t bsatos .**
-
-similar commands are available for other operating systems.
-
-     
-et's assume that BASTOS is installed
-
-
-
-
-Running BSATOS
-
-The BSATOS container can be run using:
-
-**docker run -i -t bsatos /bin/bash**
-
-Once the container is started, BSATOS can be run with:
-
-bsatos
-
-which will give a list of possible commands and a command line guide. All the steps of the pipeline can be manually run one after the other, but we recommend to launch the full pipeline with:
-
-**bsatos all**
-
-which will create a bash script with all the commands of the pipeline that can then be invoked to run the whole analysis process.
-
-We recommend to run the BSATOS container with the following command:
-
-**docker run --rm --user=$(id -u):$(id -g) -v local_folder:/BSATOS/data -i -t bsatos /bin/bash**
-
-where local_folder is a folder in the local machine that contains all the data. This folder would be mounted, within the BSATOS container, in /BSATOS/data and the owner of the data would be the local user.
+      export PATH=$PATH:/path/to/BSATOS/scripts/
 
 
 
