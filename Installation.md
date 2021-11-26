@@ -40,7 +40,7 @@ The BSATOS container can be run using:
 
 Once the container is started, BSATOS can be run with:
 
-bsatos
+**bsatos**
 
 which will give a list of possible commands and a command line guide. All the steps of the pipeline can be manually run one after the other, but we recommend to launch the full pipeline with:
 
