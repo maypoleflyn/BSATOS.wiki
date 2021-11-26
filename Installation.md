@@ -4,7 +4,7 @@ We have run BSATOS on Linux (CentOS, Ubuntu) and Mac (El Capitan v10.11.6) syste
 
 Installation: 
 
-**Run in Conda environment**
+**1) Run in Conda environment**
 
    1. Download the latest BSATOS:
 
