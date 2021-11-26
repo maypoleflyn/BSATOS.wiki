@@ -10,17 +10,17 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
  
  1. BAM file from resistant/susceptible pool (H/L pool), including only chromosome 6 
     
-    H.bam
-    L.bam
+`    H.bam`
+    `L.bam`
  
  2. BAM file from parents including only chromosome 6
 
-   M.bam:
-   P.bam
+`     M.bam`
+     `P.bam`
  
 # 3) run BASTOS script to get results using only one-step 
                                 
-bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam 
+`bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam `
 
 
  # 4)  The processing result could be found:
