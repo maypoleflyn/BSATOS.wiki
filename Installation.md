@@ -28,7 +28,7 @@ Installation:
       
       R CMD INSTALL /path/to/BSATOS/scripts/dependancy/modeest_2.1.tar.gz
 
-**2) Docker**
+**2) Run in Docker**
 
 We distribute BSATOS as a convenient dockerfile, which can be downloaded from dockerhub: 
 
