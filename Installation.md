@@ -50,7 +50,7 @@ which will create a bash script with all the commands of the pipeline that can t
 
 We recommend to run the BSATOS container with the following command:
 
- **docker run --rm --user=$(id -u):$(id -g) -v local_folder:/BSATOS/data -i -t flynshen/bsatos /bin/bash** 
+ **docker run --rm --volume $PWD:/BSATOS --workdir /BSATOS -i -t flynshen/bsatos /bin/bash** 
 
 where local_folder is a folder in the local machine that contains all the data. This folder would be mounted, within the BSATOS container, in /BSATOS/data and the owner of the data would be the local user.
 
