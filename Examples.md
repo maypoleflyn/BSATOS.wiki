@@ -18,7 +18,7 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 `     M.bam`
      `P.bam`
  
-# 3) run BASTOS script to get results using only one-step 
+# 3) run BSATOS script to get results using only one-step 
                                 
 `bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam `
 
@@ -57,7 +57,7 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
     `genome.fasta`
 
 
- # 3) run BASTOS script to get results using only one-step 
+ # 3) run BSATOS script to get results using only one-step 
                                 
 `bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam `
 
@@ -71,7 +71,7 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 
 ### Examples 3: The examples will take a longer time (~one weeks), if you want to try, please make sure that all the data is downloaded fully.
 
-The application of BASTOS to map key genes associated with apple acidity (Jia et al.2018).
+The application of BSATOS to map key genes associated with apple acidity (Jia et al.2018).
 
 In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious’ and ‘Jonathan’ extreme progenies with high apple acidity were pooled and sequenced (H_pool); extreme progenies with low apple acidity were pooled and sequenced (L_pool); we try to map the candidate genes and functional mutations associated with apple acidity.      
 
@@ -116,7 +116,7 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
   ftp://bsatos.top/bsatos/Genome/genome.fasta
 
 
-# 3) run BASTOS script to get results using only one-step 
+# 3) run BSATOS script to get results using only one-step 
                                 
 `    bsatos all --o result_folder --genome genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 H_1.fastq.gz --hf2 H_2.fastq.gz --lf1 L_1.fastq.gz --lf2 L_2.fastq.gz`
 
@@ -127,7 +127,7 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
  
 # Example 2: The examples will take a longer time (~one weeks), if you want to try, please make sure that all the data is downloaded fully.
 
- The application of BASTOS to map key genes associated with apple fruit ring rot disease.
+ The application of BSATOS to map key genes associated with apple fruit ring rot disease.
   
 In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious’ and ‘Jonathan’ extreme progenies with resistant phenotype were pooled and sequenced (R_pool); extreme progenies with susceptible phenotype were pooled and sequenced (S_pool); we try to map the candidate genes and functional mutations associated with apple ring rot disease.
 
@@ -168,7 +168,7 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
    ftp://bsatos.top/bsatos/Genome/gene.gtf
    ftp://bsatos.top/bsatos/Genome/genome.fasta
      
-# 3) run BASTOS script to get results using only one-step 
+# 3) run BSATOS script to get results using only one-step 
                                 
 
     bsatols all --o result_folder --r genome.fasta --gtf gene.gtf --pf1 P_1.fastq.gz --pf2 P_2.fastq.gz --mf1 M_1.fastq.gz --mf2 M_2.fastq.gz --hf1 R_1.fastq.gz --hf2 R_2.fastq.gz --lf1 S_1.fastq.gz --lf2 S_2.fastq.gz 
