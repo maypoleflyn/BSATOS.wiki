@@ -24,16 +24,17 @@ download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJ
 `     M.bam`
      `P.bam`
  
-# 3) run BSATOS script to get results using only one-step 
+ 3. run BSATOS script to get results using only one-step 
                                 
 `bsatos all --o result_folder --r genome.fasta --gtf gene.gtf --pb P.bam --mb M.bam --hb H.bam --lb L.bam `
 
+ 4.  The processing result could be found:
 
- # 4)  The processing result could be found:
+ftp://bsatos.top/bsatos/demo1_chr06/output_files
 
- ftp://bsatos.top/bsatos/demo1_chr06/output_files
 OR
- download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
+
+download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
