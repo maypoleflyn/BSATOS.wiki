@@ -188,6 +188,10 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
   
    ftp://bsatos.top/bsatos/Genome/gene.gtf
    ftp://bsatos.top/bsatos/Genome/genome.fasta
+
+  OR from baidu
+
+  link：https://pan.baidu.com/s/1WngQfb1hxio8creUZM-9nA?pwd=mrpp passwd：mrpp
      
 # 3) run BSATOS script to get results using only one-step 
                                 
