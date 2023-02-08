@@ -6,7 +6,13 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 
  https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
-# 2) data download (demo1_chr06) ftp://bsatos.top/bsatos/demo1_chr06
+# 2) data download (demo1_chr06) 
+
+ftp://bsatos.top/bsatos/demo1_chr06 
+
+OR 
+
+or download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
  
  1. BAM file from resistant/susceptible pool (H/L pool), including only chromosome 6 
     
@@ -27,6 +33,7 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 
  ftp://bsatos.top/bsatos/demo1_chr06/output_files
 
+or download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
@@ -39,7 +46,11 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 
  https://github.com/maypoleflyn/BSATOS/wiki/Installation
 
-# 2) data download ftp://bsatos.top/bsatos/demo2_chr10
+# 2) data download 
+
+ftp://bsatos.top/bsatos/demo2_chr10
+
+or download from baidu link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=534s password：534s
  
  1. BAM file from resistant pool/susceptible (H/L pool), including only chromosome 10 
     in the input_files:
@@ -66,7 +77,7 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 
   ftp://bsatos.top/bsatos/demo2_chr10/output_files
 
-
+  or download from baidu link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=534s password：534s
 
 
 ### Examples 3: The examples will take a longer time (~one weeks), if you want to try, please make sure that all the data is downloaded fully.
