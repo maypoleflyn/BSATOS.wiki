@@ -41,6 +41,11 @@ BSATOS will create several files and folders during its execution. See documenta
 # Demo data1 (demo_chr06)
   User could download the data from FTP ftp://bsatos.top/bsatos/demo1_chr06
 
+or download the data from baidu:
+ link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg 
+ password：0lno 
+
+
 input_files:
 
  1. reads alignment (BAM file) from two extreme pools High pool (H.bam) and Low pool (L.bam) 
@@ -65,6 +70,12 @@ run:
 1) download data from
     
   ftp://bsatos.top/bsatos/demo2_chr10
+
+or download from baidu 
+ link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=534s 
+ password：534s 
+
+
 
 and you will find H.bam (pre-aligned BAM file from High pool), L.bam (pre-aligned BAM file from Low pool), M.bam (pre-aligned BAM file from maternal parent) and P.bam (pre-aligned BAM file from pollen parent). 
 
