@@ -30,11 +30,11 @@ download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJ
 
  4.  The processing result could be found:
 
-ftp://bsatos.top/bsatos/demo1_chr06/output_files
+ ftp://bsatos.top/bsatos/demo1_chr06/output_files
 
 OR
 
-download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
+  download the data from baidu: link：https://pan.baidu.com/s/1oEM4Y0dFXTVLvn20eJWOmg password：0lno
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
@@ -50,7 +50,9 @@ Quick test: in order to demonstrate the functionality of BSATOS, we hereby provi
 # 2) data download 
 
 ftp://bsatos.top/bsatos/demo2_chr10
+
 OR
+
 download from baidu link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=534s password：534s
  
  1. BAM file from resistant pool/susceptible (H/L pool), including only chromosome 10 
@@ -77,7 +79,9 @@ download from baidu link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=5
  # 4) the processing result of BSATOS could be found:
 
   ftp://bsatos.top/bsatos/demo2_chr10/output_files
+  
   OR
+  
    download from baidu link：https://pan.baidu.com/s/1az1iYtlScyslhLnRlGVK9g?pwd=534s password：534s
 
 
@@ -117,7 +121,7 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
      ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR751/002/SRR7510382/SRR7510382_2.fastq.gz 
 
 
- 3. Download reference genome file and gtf file
+ 3. Download reference genome file and gtf file  
 
   gene.gtf:
 
@@ -126,6 +130,11 @@ In this study, in a F1 full-sub population of apple cultivar ‘Golden Delicious
   genome.fasta:
 
   ftp://bsatos.top/bsatos/Genome/genome.fasta
+
+OR from baidu
+  
+  link：https://pan.baidu.com/s/1WngQfb1hxio8creUZM-9nA?pwd=mrpp 
+  passwd：mrpp 
 
 
 # 3) run BSATOS script to get results using only one-step 
